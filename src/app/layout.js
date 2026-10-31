@@ -2,6 +2,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.css";
 
 import { Poppins, Roboto } from "next/font/google";
+import Preloader from "@/component_perloader/Preloader";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${poppins.variable} ${roboto.variable}`}>
+        <Preloader />
         {children}
       </body>
     </html>
