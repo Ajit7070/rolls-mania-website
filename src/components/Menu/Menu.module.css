@@ -223,6 +223,81 @@
 }
 
 /* =========================================
+   VIEW FULL MENU CTA
+   ========================================= */
+
+.menuCta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 38px;
+}
+
+.viewMenuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  min-width: 190px;
+  height: 46px;
+  padding: 0 24px;
+
+  background: #c9aaa3;
+  color: #ffffff;
+
+  border: 1px solid #c9aaa3;
+  border-radius: 3px;
+
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.viewMenuButton:hover {
+  background: #b9968f;
+  border-color: #b9968f;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(8, 126, 121, 0.16);
+}
+
+.buttonArrow {
+  font-size: 19px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.viewMenuButton:hover .buttonArrow {
+  transform: translateX(5px);
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .menuCta {
+    margin-top: 30px;
+  }
+
+  .viewMenuButton {
+    min-width: 180px;
+    height: 43px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewMenuButton,
+  .buttonArrow {
+    transition: none;
+  }
+}
+
+/* =========================================
    LARGE DESKTOP
    ========================================= */
 

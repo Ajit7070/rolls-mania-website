@@ -117,6 +117,16 @@
   white-space: nowrap;
 }
 
+/* HERO TITLE COLOR CUSTOMIZATION */
+
+.title .biteText {
+  color: #315d58;
+}
+
+.title .moodText {
+  color: #315d58;
+}
+
 /* =========================================
    BUTTONS
    POPPINS

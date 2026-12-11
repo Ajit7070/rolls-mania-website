@@ -528,17 +528,19 @@ export default function Menu() {
             <span className={styles.eyebrow}>
               FRESH INGREDIENTS. BOLD FLAVOURS.
             </span>
+
             <h1 id="menu-hero-title" className={styles.heroTitle}>
-              <span>OUR</span>
-              <span className={styles.heroAccent}>MENU</span>
+              <span>YOUR CRAVINGS.</span>
+              <span className={styles.heroAccent}>OUR SPECIALITY.</span>
             </h1>
+
             <p>
-              Fresh ingredients. Bold flavours.
-              <br />
-              Always Rolls Mania.
+              From timeless favourites to unexpected flavour combinations,
+              discover a menu built for every appetite.
             </p>
+
             <a className={styles.heroButton} href="#menu-categories">
-              EXPLORE THE MENU <FiArrowDown aria-hidden="true" />
+              FIND YOUR FAVOURITE <FiArrowDown aria-hidden="true" />
             </a>
           </div>
 

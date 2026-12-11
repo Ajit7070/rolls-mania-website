@@ -19,18 +19,18 @@ import styles from "./Hero.module.css";
 const highlights = [
   {
     icon: FiTruck,
-    title: "Fast Delivery",
-    text: "Promise to deliver within 30 mins",
+    title: "Delivery",
+    text: "Your favourites, delivered to your doorstep.",
   },
   {
     icon: FiShoppingBag,
-    title: "Pick Up",
-    text: "Pick up delivery at your doorstep",
+    title: "Takeaway",
+    text: "Pick it up. Dig in. Get going.",
   },
   {
     icon: FiCoffee,
-    title: "Dine In",
-    text: "Enjoy your food fresh, crispy and hot",
+    title: "Dine-In",
+    text: "Take a break and enjoy a bite with us.",
   },
 ];
 
@@ -194,9 +194,10 @@ export default function Hero() {
             </p>
 
             <h1 className={styles.title}>
-              <span className="heroTitleLine">GOODNESS</span>
-              <span className="heroTitleLine">ROLLED</span>
-              <span className="heroTitleLine">WITH LOVE</span>
+              <span className="heroTitleLine">Not Just a</span>
+              <span className={`heroTitleLine ${styles.biteText}`}>Bite.</span>
+              <span className="heroTitleLine">A Whole</span>
+              <span className={`heroTitleLine ${styles.moodText}`}>Mood.</span>
             </h1>
 
             <div className={`${styles.actions} heroActions`}>

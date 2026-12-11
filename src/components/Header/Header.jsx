@@ -69,8 +69,11 @@ export default function Header() {
               </a>
             ))}
 
-            <a href="/OpenYourRM" className={styles.rmButton}>
+            {/* <a href="/OpenYourRM" className={styles.rmButton}>
               OPEN YOUR RM
+            </a> */}
+            <a href="/OpenYourRM" className={styles.rmButton}>
+              Partner With Us
             </a>
           </nav>
 

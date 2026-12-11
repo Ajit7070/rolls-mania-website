@@ -229,8 +229,8 @@ export default function Welcome() {
             <p className={`${styles.label} welcomeLabel`}>WELCOME</p>
 
             <h2 className={`${styles.title} welcomeTitle`}>
-              <span>WE WRAP THE BEST ROLLS</span>
-              <span>IN THE COUNTRY</span>
+              <span>BORN IN PUNE</span>
+              <span>MADE FOR INDIA</span>
             </h2>
           </div>
 
@@ -283,17 +283,19 @@ export default function Welcome() {
           <div className={`${styles.panel} welcomePanel`}>
             <div className={`${styles.textWrapper} welcomeText`}>
               <p>
-                Rolls Mania being a QSR in India, Serving Rolls since 2009,
-                customers find it easy to Dine IN. Delivering a heavy meal with
-                great quality at an affordable price. Meals that will curb your
-                hunger! With a Healthy and Pocket-friendly array of Veg and Non
-                Veg on-the-go rolls, people prefer Rolls Mania as &quot;A Grab
-                and GO&quot;
+                What started as a small food kiosk in 2009 has grown into a
+                brand enjoyed by roll lovers across the country.
+              </p>
+              <p>
+                At Rolls Mania, we bring together familiar Indian flavours,
+                generous fillings and the convenience of a meal you can enjoy
+                anywhere. Whether it’s your lunch break, a quick catch-up or a
+                late-evening craving, we’re here to make every bite count.
               </p>
             </div>
 
             <Link href="/AboutUs" className={`${styles.button} welcomeButton`}>
-              <span>MORE ABOUT US</span>
+              <span>Discover Our Story</span>
               <span className={styles.arrow}>›</span>
             </Link>
           </div>

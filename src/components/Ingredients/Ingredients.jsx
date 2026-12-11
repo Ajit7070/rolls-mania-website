@@ -184,7 +184,7 @@ export default function Ingredients() {
 
       <div className={styles.background} aria-hidden="true">
         <Image
-          src="/assets/rolls-mania/ingredients/ingredients-bg.png"
+          src="/assets/rolls-mania/ingredients/ingredients-background.png"
           alt=""
           fill
           priority

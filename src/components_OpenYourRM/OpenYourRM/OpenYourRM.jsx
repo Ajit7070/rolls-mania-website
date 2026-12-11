@@ -9,6 +9,8 @@ import {
   FiUserCheck,
   FiMail,
   FiPhone,
+  FiUsers,
+  FiBookOpen,
 } from "react-icons/fi";
 
 import styles from "./OpenYourRM.module.css";
@@ -129,23 +131,20 @@ export default function OpenYourRM() {
         <div className={`rm-container ${styles.heroContainer}`}>
           {/* LEFT SIDE — EXISTING HERO CONTENT */}
           <div className={styles.heroContent}>
-            <span className={styles.eyebrow}>
-              YOUR BUSINESS. YOUR PASSION. OUR BRAND.
-            </span>
+            <span className={styles.eyebrow}>FRANCHISE OPPORTUNITIES</span>
 
             <h1 className={styles.heroTitle}>
-              OPEN YOUR
-              <span>RM</span>
+              YOUR AMBITION.
+              <span>OUR EXPERIENCE.</span>
             </h1>
 
             <p className={styles.heroDescription}>
-              Turn your entrepreneurial dream into a Rolls Mania success story.
-              Join a brand built around great food, bold flavours and happy
-              customers.
+              Build your own business with an established Indian QSR brand,
+              backed by operational expertise and a growing customer community.
             </p>
 
             <a href="#franchise-details" className={styles.heroButton}>
-              EXPLORE FRANCHISE OPPORTUNITY
+              BECOME A FRANCHISE PARTNER
               <span aria-hidden="true">↘</span>
             </a>
           </div>
@@ -167,6 +166,98 @@ export default function OpenYourRM() {
           <span className={styles.bottomDivider} />
           <span>MADE FOR FOOD LOVERS</span>
         </div> */}
+      </section>
+
+      {/* ABOUT THE OPPORTUNITY SECTION */}
+      <section className={styles.opportunitySection}>
+        <div className={`rm-container ${styles.opportunityContainer}`}>
+          {/* SECTION HEADING */}
+          <div className={styles.opportunityHeader}>
+            <div className={styles.opportunityEyebrow}>
+              <span className={styles.eyebrowLine}></span>
+              <span>ABOUT THE OPPORTUNITY</span>
+              <span className={styles.eyebrowLine}></span>
+            </div>
+
+            <h2 className={styles.opportunityTitle}>
+              <span className={styles.titleTeal}>BUILD SOMETHING OF</span>
+              <span className={styles.titleRed}>YOUR OWN.</span>
+            </h2>
+
+            {/* <div className={styles.opportunityUnderline}></div> */}
+          </div>
+
+          {/* MAIN CONTENT */}
+          <div className={styles.opportunityBody}>
+            {/* LEFT CONTENT */}
+            <div className={styles.opportunityLeft}>
+              {/* DESCRIPTION */}
+              <div className={styles.opportunityDescription}>
+                <p>
+                  At Rolls Mania, we believe successful businesses are built on
+                  strong partnerships, clear processes and a shared vision.
+                </p>
+
+                <p>
+                  Our franchise model is designed to support aspiring
+                  entrepreneurs and experienced business owners looking to enter
+                  the quick-service restaurant industry.
+                </p>
+
+                <p>
+                  With established operating systems, product expertise,
+                  training and ongoing guidance, we help our partners navigate
+                  each stage of their business journey.
+                </p>
+              </div>
+
+              {/* BENEFITS */}
+              <div className={styles.opportunityBenefits}>
+                <div className={styles.opportunityBenefit}>
+                  <div className={styles.benefitIcon}>
+                    <FiUsers aria-hidden="true" />
+                  </div>
+                  <h3>
+                    Proven
+                    <br />
+                    Model
+                  </h3>
+                </div>
+
+                <div className={styles.opportunityBenefit}>
+                  <div className={styles.benefitIcon}>
+                    <FiBookOpen aria-hidden="true" />
+                  </div>
+                  <h3>
+                    Training &
+                    <br />
+                    Support
+                  </h3>
+                </div>
+
+                <div className={styles.opportunityBenefit}>
+                  <div className={styles.benefitIcon}>
+                    <FiTrendingUp aria-hidden="true" />
+                  </div>
+                  <h3>
+                    Growth
+                    <br />
+                    Opportunity
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            {/* RIGHT FOOD IMAGE */}
+            <div className={styles.opportunityVisual}>
+              <img
+                src="/assets/rolls-mania/openyourrm/rolls.png"
+                alt="Freshly prepared Rolls Mania rolls"
+                draggable="false"
+              />
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* FRANCHISE DETAILS + ENQUIRY FORM */}

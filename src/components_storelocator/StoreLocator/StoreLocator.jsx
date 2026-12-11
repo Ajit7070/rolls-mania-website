@@ -300,25 +300,22 @@ export default function StoreLocator() {
         <div className={`rm-container ${styles.heroInner}`}>
           {/* LEFT SIDE — HERO CONTENT */}
           <div className={styles.heroContent}>
-            <span className={styles.eyebrow}>
-              GOODNESS IS CLOSER THAN YOU THINK
-            </span>
+            <span className={styles.eyebrow}>FIND YOUR ROLLS MANIA.</span>
 
             <h1 className={styles.heroTitle}>
-              FIND YOUR
-              <span>ROLLS MANIA.</span>
+              YOUR FAVOURITE ROLL
+              <span>IS CLOSER THAN YOU THINK.</span>
             </h1>
 
             <p className={styles.heroDescription}>
-              Your favourite rolls are never too far away. Find a store near you
-              and get ready to roll.
+              Find a Rolls Mania outlet near you and make your next food break a
+              little better.
             </p>
 
             <a href="#find-stores" className={styles.heroButton}>
               FIND A STORE <FiArrowRight aria-hidden="true" />
             </a>
           </div>
-
           {/* RIGHT SIDE — ANIMATED FOOD IMAGE */}
           <div className={styles.heroFoodMotion} aria-hidden="true">
             <img

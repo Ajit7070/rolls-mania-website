@@ -1135,3 +1135,36 @@
     font-size: 0.88rem;
   }
 }
+
+/* ==========================================
+   STORE LOCATOR HERO — UPDATED HEADING SIZE
+========================================== */
+
+/* Desktop */
+.heroTitle {
+  font-size: clamp(3.5rem, 5.5vw, 6.5rem) !important;
+  line-height: 0.88 !important;
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .heroTitle {
+    font-size: clamp(2.8rem, 10.5vw, 4.8rem) !important;
+    line-height: 0.92 !important;
+  }
+}
+
+/* Small Mobile */
+@media screen and (max-width: 420px) {
+  .heroTitle {
+    font-size: clamp(2.5rem, 10vw, 3.4rem) !important;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) and (max-width: 1100px) {
+  .heroTitle {
+    font-size: clamp(3rem, 5.5vw, 4.5rem) !important;
+    line-height: 0.9 !important;
+  }
+}

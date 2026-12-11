@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { FiArrowRight, FiCheckCircle } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
 
 import styles from "./AboutUs.module.css";
 
@@ -17,21 +17,21 @@ const values = [
   {
     title: "QUALITY",
     description:
-      "Best-quality products made with care, fresh ingredients and attention to every roll.",
+      "From preparation to presentation, we focus on delivering a food experience we can be proud of.",
     icon: "quality.png",
     color: "red",
   },
   {
     title: "QUANTITY",
     description:
-      "A wholesome, satisfying meal with generous portions and flavours worth coming back for.",
+      "Generous fillings and satisfying portions, because a good meal should leave you feeling fulfilled.",
     icon: "quantity.png",
     color: "orange",
   },
   {
     title: "QUICK SERVICE",
     description:
-      "Quick to serve, easy to enjoy and made for people who are always on the move.",
+      "Made for everyday life, with a focus on convenience and efficient service.",
     icon: "quick-service.png",
     color: "green",
   },
@@ -40,33 +40,43 @@ const values = [
 const milestones = [
   {
     year: "2009",
-    title: "Where It Started",
-    description: "The beginning of our rolling journey.",
+    title: "Where It All Began",
+    description:
+      "A small food kiosk in Magarpatta, Pune, marked the beginning of Rolls Mania.",
   },
   {
-    year: "2012",
-    title: "Taking Shape",
-    description: "Building the foundation for growth.",
+    year: "2010",
+    title: "A Bigger Beginning",
+    description:
+      "Our early outlet expansion laid the foundation for the brand's future.",
   },
   {
     year: "2015",
-    title: "New Opportunities",
-    description: "Growing our reach and possibilities.",
-  },
-  {
-    year: "2018",
-    title: "Growing Together",
-    description: "Taking the Rolls Mania experience further.",
+    title: "The Franchise Journey",
+    description:
+      "We introduced our franchise model, opening doors for entrepreneurs to grow with us.",
   },
   {
     year: "2019",
-    title: "More Goodness",
-    description: "Continuing to serve our roll-loving community.",
+    title: "100 Outlets and Counting",
+    description:
+      "Rolls Mania crossed the milestone of 100 outlets across India.",
   },
+  // {
+  //   year: "2019",
+  //   title: "More Goodness",
+  //   description: "Continuing to serve our roll-loving community.",
+  // },
   {
     year: "2021",
     title: "The Journey Continues",
     description: "Moving forward with the same love for rolls.",
+  },
+  {
+    year: "2026",
+    title: "Building the Next Chapter",
+    description:
+      "With continued expansion, new infrastructure and evolving customer experiences, our journey moves forward.",
   },
 ];
 
@@ -76,7 +86,7 @@ const team = [
     role: "Director",
     quote:
       "Dream it. Chase it. One day, Success will be history and you will be building empire based on that one dream",
-    image: "team4.png",
+    image: "team4.jpeg",
     number: "01",
   },
   {
@@ -84,7 +94,7 @@ const team = [
     role: "Director",
     quote:
       "Sky is not limit;your belief system is. So belive in yorself - dream big to grow big!",
-    image: "team5.png",
+    image: "team5.jpeg",
     number: "02",
   },
   {
@@ -94,6 +104,51 @@ const team = [
       "In the graph called Life success is achieved with the highs and lows",
     image: "team6.png",
     number: "03",
+  },
+];
+
+const brandValues = [
+  {
+    number: "01",
+    title: "Customer First",
+    description: "Every decision begins with the people we serve.",
+    keyword: "PEOPLE COME FIRST",
+    image: "customerfirst.png",
+    accent: "pink",
+  },
+  {
+    number: "02",
+    title: "Consistency",
+    description: "A familiar experience, wherever you find us.",
+    keyword: "GOODNESS EVERY TIME",
+    image: "consistency.png",
+    accent: "teal",
+  },
+  {
+    number: "03",
+    title: "Innovation",
+    description: "Always exploring what's next in food and business.",
+    keyword: "ALWAYS EVOLVING",
+    image: "innovation.png",
+    accent: "yellow",
+  },
+  {
+    number: "04",
+    title: "Integrity",
+    description:
+      "Building trust through responsible practices and honest relationships.",
+    keyword: "BUILT ON TRUST",
+    image: "integrity.png",
+    accent: "brown",
+  },
+  {
+    number: "05",
+    title: "Growth Together",
+    description:
+      "Creating opportunities for our teams, franchise partners and communities.",
+    keyword: "GROWING TOGETHER",
+    image: "growthtogether.png",
+    accent: "green",
   },
 ];
 
@@ -341,16 +396,14 @@ export default function AboutUs() {
               <span className={styles.eyebrow}>ROLLIN' GOODNESS</span>
 
               <h1 id="about-hero-title" className={styles.heroTitle}>
-                <span className={styles.heroLineOne}>GOOD FOOD.</span>
-                <span className={styles.heroLineTwo}>GOOD MOOD.</span>
-                <span className={styles.heroLineThree}>OUR STORY.</span>
+                <span className={styles.heroLineOne}>A SIMPLE IDEA.</span>
+                <span className={styles.heroLineTwo}>A BIGGER</span>
+                <span className={styles.heroLineThree}>DREAM.</span>
               </h1>
 
               <p className={styles.heroDescription}>
-                India&apos;s favourite rolls quick-service restaurant chain,
-                serving great food and happy people since 2009.
+                An Indian favourite, reimagined for a new generation.
               </p>
-
               <Link href="#our-story" className={styles.darkButton}>
                 <span>OUR JOURNEY</span>
                 <FiArrowRight aria-hidden="true" />
@@ -425,25 +478,36 @@ export default function AboutUs() {
             <span className={styles.sectionLabel}>WHO WE ARE</span>
 
             <h2 id="about-story-title" className={styles.sectionTitle}>
-              INDIA&apos;S BIGGEST ROLLS
+              From a Small Kiosk
               <br />
-              QUICK SERVICE
-              <span>RESTAURANT CHAIN.</span>
+              to a Growing
+              <span>National Brand.</span>
             </h2>
 
             <p className={styles.bodyText}>
-              Rolls Mania is a quick-service restaurant chain built around great
-              food, happy people and innovation. We serve a wide range of
-              delicious rolls, meals and sides prepared with fresh ingredients,
-              unique flavours and a whole lot of love.
+              Every great journey starts with a simple idea. In 2009, Rolls
+              Mania began as a small kiosk in Magarpatta, Pune, with a vision to
+              make everyday Indian food more exciting, satisfying and
+              convenient.
             </p>
-
             <p className={styles.bodyText}>
-              From a quick bite to a satisfying meal, our aim is to bring
-              flavour, convenience and a memorable food experience to every
-              customer.
+              Inspired by familiar Indian flavours and the comfort of a meal
+              wrapped in a roti, founders Puneet Kansal, Gagan Sial and
+              Sukhpreet Sial set out to create something people could enjoy
+              anytime, anywhere.
             </p>
-
+            <p className={styles.bodyText}>
+              What started with a handful of customers soon grew into a
+              nationwide brand. Over the years, our menu has evolved to include
+              signature rolls, loaded fries, meal boxes, snacks and refreshing
+              beverages.
+            </p>
+            <p className={styles.bodyText}>
+              Through every milestone, our promise remains the same — serving
+              delicious food, offering genuine value and creating experiences
+              worth coming back for.
+            </p>
+            <p className={styles.bodyText}>And we're only getting started.</p>
             <Link href="/MenuPage" className={styles.mintButton}>
               <span>EXPLORE OUR MENU</span>
               <FiArrowRight aria-hidden="true" />
@@ -476,13 +540,14 @@ export default function AboutUs() {
             <span className={styles.sectionLabel}>OUR PHILOSOPHY</span>
 
             <h2 id="about-philosophy-title" className={styles.sectionTitle}>
-              A NUTRITION MEAL
-              <span>ON-THE-GO!</span>
+              GOOD FOOD
+              <span>SHOULD BE SIMPLE.</span>
             </h2>
 
             <p className={styles.bodyText}>
-              We believe a great meal should bring together satisfying food,
-              generous portions and quick, convenient service.
+              We believe that enjoying a great meal shouldn't mean compromising
+              on taste, portion size, convenience or value. Everything we do is
+              guided by three simple principles.
             </p>
 
             <div className={styles.valuesGrid}>
@@ -554,6 +619,10 @@ export default function AboutUs() {
           VISION
       ================================================= */}
 
+      {/* ================================================
+    VISION & MISSION
+================================================= */}
+
       <section className={styles.vision} aria-labelledby="about-vision-title">
         <div className={`rm-container ${styles.visionGrid}`}>
           <div className={styles.visionVisual} data-about-reveal>
@@ -568,23 +637,133 @@ export default function AboutUs() {
           </div>
 
           <div className={styles.visionContent} data-about-reveal>
-            <span className={styles.sectionLabel}>OUR VISION</span>
+            <span className={styles.sectionLabel}>OUR VISION & MISSION</span>
 
             <h2 id="about-vision-title" className={styles.sectionTitle}>
               A GLOBAL LEADER IN
-              <span>QUICK-SERVICE DINING,</span>
-              SERVING QUALITY FOOD
-              <span>WITH PROMPT SERVICE.</span>
+              <span>QUICK-SERVICE DINING.</span>
             </h2>
 
-            {/* <p className={styles.bodyText}>
-              Our vision is to keep building a trusted food brand through
-              quality, convenience, innovation and a love for great rolls.
-            </p> */}
+            <div className={styles.visionMissionBlock}>
+              <h3>Our Vision</h3>
+              <p className={styles.bodyText}>
+                To build a globally recognised Indian quick-service restaurant
+                brand, known for distinctive flavours, consistent quality and
+                exceptional customer experiences.
+              </p>
+            </div>
+
+            <div className={styles.visionMissionBlock}>
+              <h3>Our Mission</h3>
+              <p className={styles.bodyText}>
+                To make satisfying, accessible and flavourful food a part of
+                everyday life while creating meaningful growth opportunities for
+                our people and business partners.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
+      {/* ================================================
+    OUR BRAND VALUES — ILLUSTRATED JOURNEY
+================================================= */}
+
+      <section
+        className={styles.brandValues}
+        aria-labelledby="about-values-title"
+      >
+        <div className={`rm-container ${styles.brandValuesContainer}`}>
+          {/* Heading — kept as it is */}
+          <div className={styles.brandValuesHeading} data-about-reveal>
+            <span className={styles.sectionLabel}>OUR VALUES</span>
+
+            <h2 id="about-values-title">
+              MORE THAN FOOD.
+              <span> IT'S WHAT WE STAND FOR.</span>
+            </h2>
+
+            <p>
+              The values behind every roll we make, every customer we serve and
+              every relationship we build.
+            </p>
+          </div>
+
+          {/* Illustrated Values Journey */}
+          <div className={styles.brandValuesJourney}>
+            <div className={styles.valuesJourneyPath} aria-hidden="true">
+              <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
+                <path
+                  d="
+        M0 10
+        C45 10 75 10 120 10
+        C180 10 180 65 240 65
+        C300 65 300 10 360 10
+        C420 10 420 65 480 65
+        C540 65 540 10 600 10
+        C660 10 660 65 720 65
+        C780 65 780 10 840 10
+        C900 10 900 65 960 65
+        C1020 65 1020 10 1080 10
+        C1125 10 1155 10 1200 10
+      "
+                  fill="none"
+                  stroke="#36bfb6"
+                  strokeWidth="7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </div>
+
+            {brandValues.map((item) => (
+              <article
+                className={`${styles.brandJourneyItem} ${styles[item.accent]}`}
+                key={item.title}
+                data-about-reveal
+              >
+                <div className={styles.brandJourneyVisual}>
+                  <div className={styles.brandJourneyImageBg} />
+
+                  <Image
+                    src={`${ASSETS}/${item.image}`}
+                    alt={item.title}
+                    width={700}
+                    height={700}
+                    sizes="(max-width: 575px) 80vw, (max-width: 991px) 40vw, 20vw"
+                    className={styles.brandJourneyImage}
+                  />
+
+                  <span className={styles.brandJourneyNumber}>
+                    {item.number}
+                  </span>
+                </div>
+
+                <div className={styles.brandJourneyContent}>
+                  <span className={styles.brandJourneyKeyword}>
+                    {item.keyword}
+                  </span>
+
+                  <h3>{item.title}</h3>
+
+                  <span className={styles.brandJourneyUnderline} />
+
+                  <p>{item.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          {/* Our Promise */}
+          <div className={styles.brandValuesFooter} data-about-reveal>
+            <span>OUR PROMISE</span>
+            <p>
+              Great food brings people together.
+              <strong> Great values keep us moving forward.</strong>
+            </p>
+          </div>
+        </div>
+      </section>
       {/* ================================================
           TEAM
       ================================================= */}
@@ -592,15 +771,17 @@ export default function AboutUs() {
       <section className={styles.team} aria-labelledby="about-team-title">
         <div className="rm-container">
           <div className={styles.teamHeading} data-about-reveal>
-            <span className={styles.sectionLabel}>THE PEOPLE BEHIND IT</span>
+            <span className={styles.sectionLabel}>Meet our leadership</span>
 
             <h2 id="about-team-title" className={styles.sectionTitle}>
-              BEHIND THE <span>TASTE.</span>
+              THREE LEADERS. <br />
+              <span> ONE SHARED VISION.</span>
             </h2>
 
             <p className={styles.bodyText}>
-              Every great roll is backed by people who share a passion for food,
-              service and building something special.
+              Behind Rolls Mania are three entrepreneurs united by a shared
+              passion for food, business and building a homegrown Indian brand
+              with global ambitions.
             </p>
           </div>
 
@@ -653,7 +834,8 @@ export default function AboutUs() {
             <span className={styles.sectionLabel}>OUR JOURNEY</span>
 
             <h2 id="about-journey-title" className={styles.sectionTitle}>
-              THIS IS HOW WE <span>WALKED ON.</span>
+              THE MILESTONES THAT <br />
+              <span>MADE US.</span>
             </h2>
 
             <p className={styles.bodyText}>

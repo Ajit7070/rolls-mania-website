@@ -10,27 +10,27 @@ import styles from "./Menu.module.css";
 gsap.registerPlugin(ScrollTrigger);
 const menuItems = [
   {
-    title: "Roll",
+    title: "Signature Rolls",
     image: "/assets/rolls-mania/menu/roll.png",
     alt: "Rolls Mania Roll",
   },
   {
-    title: "Sides",
+    title: "Sides & Snacks",
     image: "/assets/rolls-mania/menu/sides.png",
     alt: "Rolls Mania Sides",
   },
   {
-    title: "Fries Menia",
+    title: "Fries Mania",
     image: "/assets/rolls-mania/menu/fries-mania.png",
     alt: "Rolls Mania Fries Menia",
   },
   {
-    title: "Meal Box",
+    title: "Meal Boxes",
     image: "/assets/rolls-mania/menu/meal-box.png",
     alt: "Rolls Mania Meal Box",
   },
   {
-    title: "Bevies",
+    title: "Beverages",
     image: "/assets/rolls-mania/menu/bevs.png",
     alt: "Rolls Mania Beverages",
   },
@@ -86,6 +86,15 @@ export default function Menu() {
             ease: "back.out(1.15)",
           },
           "-=0.3"
+        )
+        .from(
+          ".menuCta",
+          {
+            opacity: 0,
+            y: 20,
+            duration: 0.55,
+          },
+          "-=0.2"
         );
 
       /* =========================================
@@ -225,7 +234,9 @@ export default function Menu() {
           <div className={styles.heading}>
             <p className={`${styles.label} menuLabel`}>MENU</p>
 
-            <h2 className={`${styles.title} menuTitle`}>ORDER NOW !</h2>
+            <h2 className={`${styles.title} menuTitle`}>
+              GOOD FOOD FOR EVERY MOOD.
+            </h2>
           </div>
 
           {/* =========================================
@@ -255,6 +266,13 @@ export default function Menu() {
                 </p>
               </Link>
             ))}
+          </div>
+          {/* VIEW FULL MENU CTA */}
+          <div className={`${styles.menuCta} menuCta`}>
+            <Link href="/MenuPage" className={styles.viewMenuButton}>
+              <span>VIEW FULL MENU</span>
+              <span className={styles.buttonArrow}>→</span>
+            </Link>
           </div>
         </div>
       </div>
