@@ -3,11 +3,10 @@ import Footer from "@/components/Footer/Footer";
 import StoreLocator from "@/components_storelocator/StoreLocator/StoreLocator";
 
 export const metadata = {
-  title: "Store Locator | Rolls Mania",
+  title: "Find Rolls Mania Near You | Store Locator",
   description:
-    "Find your nearest Rolls Mania store. Explore locations by country, state, and city and get directions.",
+    "Find your nearest Rolls Mania outlet and visit us for your favourite rolls and snacks.",
 };
-
 export default function StoreLocatorPage() {
   return (
     <>

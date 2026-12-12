@@ -7,6 +7,13 @@ import VideoSection from "@/components/VideoSection/VideoSection";
 import Testimonials from "@/components/Testimonials/Testimonials";
 import Footer from "@/components/Footer/Footer";
 
+// SEO Metadata
+export const metadata = {
+  title: "Rolls Mania | Signature Rolls, Wraps, Fries & More",
+  description:
+    "Explore delicious signature rolls, wraps, fries and more at Rolls Mania.",
+};
+
 export default function Home() {
   return (
     <>

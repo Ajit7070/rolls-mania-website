@@ -4,7 +4,7 @@ import MenuPage from "@/components_menu/MenuPage";
 import Footer from "@/components/Footer/Footer";
 
 export const metadata = {
-  title: "Our Menu | Rolls Mania",
+  title: "Explore Rolls Mania Menu | Veg & Chicken Rolls",
   description:
     "Explore Rolls Mania favourites, signature rolls, crunchy wraps, meal boxes, fries, sides, drinks and combos.",
 };
