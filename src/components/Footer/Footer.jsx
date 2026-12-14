@@ -2,10 +2,12 @@
 
 import { useLayoutEffect, useRef } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import styles from "./Footer.module.css";
+
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Footer() {
@@ -36,7 +38,7 @@ export default function Footer() {
             y: 25,
             duration: 0.6,
           },
-          "-=0.4"
+          "-=0.4",
         )
         .from(
           ".footerOrder",
@@ -45,7 +47,7 @@ export default function Footer() {
             x: 30,
             duration: 0.6,
           },
-          "-=0.4"
+          "-=0.4",
         )
         .from(
           ".footerNavItem",
@@ -55,7 +57,7 @@ export default function Footer() {
             duration: 0.4,
             stagger: 0.06,
           },
-          "-=0.3"
+          "-=0.3",
         )
         .from(
           ".footerBottom",
@@ -64,7 +66,16 @@ export default function Footer() {
             y: 10,
             duration: 0.4,
           },
-          "-=0.2"
+          "-=0.2",
+        )
+        .from(
+          ".footerCopyright",
+          {
+            opacity: 0,
+            y: 8,
+            duration: 0.4,
+          },
+          "-=0.2",
         );
     }, footerRef);
 
@@ -85,10 +96,7 @@ export default function Footer() {
 
   return (
     <footer ref={footerRef} className={styles.footer}>
-      {/* =====================================================
-          BACKGROUND
-          ===================================================== */}
-
+      {/* BACKGROUND */}
       <div className={styles.background} aria-hidden="true">
         <Image
           src="/assets/rolls-mania/footer/footer-bg4.png"
@@ -99,20 +107,27 @@ export default function Footer() {
         />
       </div>
 
-      {/* =====================================================
-          CONTENT
-          ===================================================== */}
-
+      {/* CONTENT */}
       <div className="rm-container">
         <div className={styles.inner}>
-          {/* =================================================
-              TOP CONTENT
-              ================================================= */}
-
+          {/* TOP CONTENT */}
           <div className={styles.topContent}>
-            {/* LOGO */}
+            {/* LOGO - HOMEPAGE LINK */}
+            <Link
+              href="/"
+              className={`${styles.logoWrapper} footerLogo`}
+              aria-label="Rolls Mania Home"
+              onClick={(e) => {
+                if (window.location.pathname === "/") {
+                  e.preventDefault();
 
-            <div className={`${styles.logoWrapper} footerLogo`}>
+                  window.scrollTo({
+                    top: 0,
+                    behavior: "smooth",
+                  });
+                }
+              }}
+            >
               <Image
                 src="/assets/rolls-mania/footer/rollsmania-footer-logo.png"
                 alt="Rolls Mania"
@@ -120,10 +135,9 @@ export default function Footer() {
                 height={203}
                 className={styles.logo}
               />
-            </div>
+            </Link>
 
             {/* CENTER CTA */}
-
             <div className={`${styles.cta} footerCta`}>
               <p className={styles.ctaSmall}>FEELING HUNGRY!</p>
 
@@ -134,11 +148,9 @@ export default function Footer() {
             </div>
 
             {/* ORDER BUTTON */}
-
             <div className={`${styles.orderWrapper} footerOrder`}>
-              <a href="MenuPage" className={styles.orderButton}>
+              <a href="/MenuPage" className={styles.orderButton}>
                 <span>ORDER NOW</span>
-
                 <span className={styles.buttonArrow}>
                   <span></span>
                 </span>
@@ -146,10 +158,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* =================================================
-              NAVIGATION
-              ================================================= */}
-
+          {/* NAVIGATION */}
           <nav className={styles.navigation} aria-label="Footer navigation">
             {navigation.map((item) => (
               <a
@@ -162,16 +171,10 @@ export default function Footer() {
             ))}
           </nav>
 
-          {/* =================================================
-              DIVIDER
-              ================================================= */}
-
+          {/* DIVIDER */}
           <div className={styles.divider}></div>
 
-          {/* =================================================
-              BOTTOM LINKS
-              ================================================= */}
-
+          {/* BOTTOM LINKS */}
           <div className={`${styles.bottomLinks} footerBottom`}>
             <a
               href="/assets/rolls-mania/store_locator/documents/Term-and-condition.pdf"
@@ -188,6 +191,24 @@ export default function Footer() {
             >
               Privacy Policy
             </a>
+          </div>
+
+          {/* COPYRIGHT */}
+          <div className={`${styles.copyright} footerCopyright`}>
+            <p className={styles.copyrightLeft}>
+              Copyright ©2022 All rights reserved
+            </p>
+
+            <p className={styles.copyrightRight}>
+              Designed and Developed By{" "}
+              <a
+                href="https://beingaddictive.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Being Addictive
+              </a>
+            </p>
           </div>
         </div>
       </div>

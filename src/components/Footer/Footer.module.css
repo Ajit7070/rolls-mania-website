@@ -166,7 +166,9 @@
   font-weight: 400;
   line-height: 1;
 
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .orderButton:hover {
@@ -231,7 +233,9 @@
   text-decoration: none;
   white-space: nowrap;
 
-  transition: color 0.25s ease, transform 0.25s ease;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .navItem:hover {
@@ -645,5 +649,77 @@
   .navItem,
   .bottomLinks a {
     transition: none;
+  }
+}
+
+/* =========================================================
+   COPYRIGHT / DEVELOPER CREDIT
+   ========================================================= */
+
+.copyright {
+  width: 100%;
+  margin-top: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.copyrightLeft,
+.copyrightRight {
+  margin: 0;
+  color: #3d3d3d;
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.copyrightRight {
+  text-align: right;
+}
+
+.copyright a {
+  color: #3d3d3d;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.copyright a:hover {
+  color: var(--rm-dark-rose);
+  text-decoration: underline;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+  .copyrightLeft,
+  .copyrightRight {
+    font-size: 10px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+  .copyright {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+    margin-top: 14px;
+  }
+
+  .copyrightLeft,
+  .copyrightRight {
+    font-size: 10px;
+    text-align: center;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .copyrightLeft,
+  .copyrightRight {
+    font-size: 9px;
   }
 }

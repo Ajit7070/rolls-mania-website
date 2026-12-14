@@ -95,7 +95,7 @@ export default function ContactPage() {
                 y: 12,
                 duration: 0.5,
               },
-              "-=0.35"
+              "-=0.35",
             );
 
           gsap.from(".contactFormCard", {
@@ -178,7 +178,7 @@ export default function ContactPage() {
             ease: "sine.inOut",
             delay: 1.3,
           });
-        }
+        },
       );
 
       return () => mm.revert();
@@ -212,7 +212,7 @@ export default function ContactPage() {
     }
 
     setFormStatus(
-      "Your details are valid. Connect your email/API endpoint to enable message delivery."
+      "Your details are valid. Connect your email/API endpoint to enable message delivery.",
     );
   };
 
@@ -276,14 +276,13 @@ export default function ContactPage() {
               <p className={styles.heroEyebrow}>CONTACT US</p>
 
               <h1 id="contact-title" className={styles.heroTitle}>
-                WE’RE HERE
-                <span>FOR YOU</span>
+                GOOD CONVERSATIONS
+                <span>START HERE.</span>
               </h1>
 
               <p className={styles.heroDescription}>
-                Questions, feedback or just craving a great roll?
-                <br className={styles.desktopBreak} />
-                Drop us a message!
+                Whether you have a question, feedback, a business enquiry or an
+                idea you'd like to share, we'd love to hear from you.
               </p>
 
               <nav
@@ -321,7 +320,7 @@ export default function ContactPage() {
             <div className={styles.formLayout}>
               {/* LEFT: EXISTING FORM — FUNCTIONALITY UNCHANGED */}
               <div className={`${styles.formCard} contactFormCard`}>
-                <p className={styles.sectionEyebrow}>FILL IN THE DETAILS</p>
+                <p className={styles.sectionEyebrow}>LET'S GET IN TOUCH.</p>
 
                 <h2 id="contact-form-title" className={styles.formTitle}>
                   SEND US A MESSAGE
