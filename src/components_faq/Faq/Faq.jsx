@@ -5,44 +5,41 @@ import { FiPlus, FiMinus, FiArrowRight } from "react-icons/fi";
 import styles from "./Faq.module.css";
 
 // const categories = ["All Questions", "Our Food", "Orders", "Stores"];
-const categories = [
-  "All Questions",
-  "Investment & Costs",
-  "Franchise & Eligibility",
-  "Store & Support",
-];
+
+const categories = ["All Questions", "Customer FAQs", "Franchise FAQs"];
+
 const faqItems = [
   {
     id: 1,
-    category: "Franchise & Eligibility",
+    category: "Franchise FAQs",
     question: "Why should I join the ROLLS MANIA team?",
     answer:
       "Joining the ROLLS MANIA® team gives you a lucrative opportunity to own your own business, a proven business with a modest investment, simple operations, flexible floor plans, national and local support, national and regional advertising, a training program, ongoing learning for our owners and their staff, store development assistance, design support; lease negotiations, construction guidance and much more",
   },
   {
     id: 2,
-    category: "Investment & Costs",
+    category: "Franchise FAQs",
     question: " How much is the investment for franchisee?",
     answer:
       "The investment can start from INR 15,00,000 onward. This includes the initial franchise fee. For a better idea of the Franchise Model, contact us.",
   },
   {
     id: 3,
-    category: "Investment & Costs",
+    category: "Franchise FAQs",
     question: "How much does it cost to open a ROLLS MANIA?",
     answer:
       "In addition to the franchise fee, each location is different and the initial investment varies depending on restaurant, build out costs, location, etc. For a better idea of the capital requirements, contact us.",
   },
   {
     id: 4,
-    category: "Store & Support",
+    category: "Franchise FAQs",
     question: "What is an Area Manager?",
     answer:
       "An Area Manager is a local, on-site representative of the ROLLS MANIA® concept. Your Area Manager will be your primary contact in your local area and will be able to provide local support not only throughout the application process but continued support as you operate your store.",
   },
   {
     id: 5,
-    category: "Franchise & Eligibility",
+    category: "Franchise FAQs",
     question:
       "What is the required criteria for a preferred Franchisee for ROLLS MANIA?",
     answer:
@@ -50,7 +47,7 @@ const faqItems = [
   },
   {
     id: 6,
-    category: "Store & Support",
+    category: "Franchise FAQs",
     question:
       "What factors should I consider when selecting a store for a ROLLS MANIA outlet?",
     answer:
@@ -58,21 +55,21 @@ const faqItems = [
   },
   {
     id: 7,
-    category: "Store & Support",
+    category: "Franchise FAQs",
     question: "What is the duration of the Franchisee Agreement?",
     answer:
       "The Franchisee Agreement is valid for 5 years and can be renewed every 5 years.",
   },
   {
     id: 8,
-    category: "Store & Support",
+    category: "Franchise FAQs",
     question: "Will you provide the training for the staff?",
     answer:
       "Yes. An in-depth training of the Kitchen staff is done from our end before the inception of any outlet. We have set standard training modules and we also provide online training whenever required.",
   },
   {
     id: 9,
-    category: "Store & Support",
+    category: "Franchise FAQs",
     question:
       "What are the other benefits of owning a franchise with ROLLS MANIA?",
     answer:
@@ -80,14 +77,68 @@ const faqItems = [
   },
 ];
 
+const customerFaqItems = [
+  {
+    id: 10,
+    category: "Customer FAQs",
+    question: "How can I order from Rolls Mania?",
+    answer:
+      "You can order through our online ordering platform, visit your nearest outlet or order through available food delivery platforms.",
+  },
+  {
+    id: 11,
+    category: "Customer FAQs",
+    question: "Does Rolls Mania offer vegetarian options?",
+    answer:
+      "Yes! Our menu includes a variety of vegetarian rolls, sides, meal boxes and beverages.",
+  },
+  {
+    id: 12,
+    category: "Customer FAQs",
+    question: "Can I customise my order?",
+    answer:
+      "Selected products can be customised with additional fillings, dips and available upgrades.",
+  },
+  {
+    id: 13,
+    category: "Customer FAQs",
+    question: "How can I find my nearest Rolls Mania outlet?",
+    answer:
+      "Visit our Store Locator and search using your city, area or PIN code.",
+  },
+  {
+    id: 14,
+    category: "Customer FAQs",
+    question: "Does every outlet offer the same menu?",
+    answer:
+      "Product availability, prices and promotional offers may vary depending on your location.",
+  },
+  {
+    id: 15,
+    category: "Customer FAQs",
+    question: "Where can I find nutritional and allergen information?",
+    answer:
+      "You can access available nutritional and allergen information through our website. Please inform the outlet team of any specific food allergies before ordering.",
+  },
+  {
+    id: 16,
+    category: "Customer FAQs",
+    question: "How can I share feedback about my order?",
+    answer:
+      "Visit our Contact Us page and provide your order details so our team can assist you.",
+  },
+];
+
+const allFaqItems = [...customerFaqItems, ...faqItems];
+
 export default function Faq() {
   const [activeCategory, setActiveCategory] = useState("All Questions");
-  const [openItem, setOpenItem] = useState(1);
+  const [openItem, setOpenItem] = useState(10);
 
   const filteredItems =
     activeCategory === "All Questions"
-      ? faqItems
-      : faqItems.filter((item) => item.category === activeCategory);
+      ? allFaqItems
+      : allFaqItems.filter((item) => item.category === activeCategory);
 
   const handleCategoryChange = (category) => {
     setActiveCategory(category);
@@ -137,12 +188,12 @@ export default function Faq() {
 
               event.currentTarget.style.setProperty(
                 "--hero-tilt-x",
-                `${y * -8}deg`
+                `${y * -8}deg`,
               );
 
               event.currentTarget.style.setProperty(
                 "--hero-tilt-y",
-                `${x * 10}deg`
+                `${x * 10}deg`,
               );
             }}
             onMouseLeave={(event) => {
@@ -173,12 +224,13 @@ export default function Faq() {
             <span className={styles.sectionLabel}>HERE TO HELP</span>
 
             <h2 className={styles.sectionTitle}>
-              FREQUENTLY ASKED
-              <span>QUESTIONS</span>
+              A LITTLE CURIOUS?
+              <span>WE'RE HERE TO HELP.</span>
             </h2>
 
             <p className={styles.sectionDescription}>
-              Curious about something? Find your answer below.
+              Everything you need to know about our food, outlets and ordering
+              experience.
             </p>
           </div>
 
@@ -292,12 +344,12 @@ export default function Faq() {
 
                   event.currentTarget.style.setProperty(
                     "--tilt-x",
-                    `${y * -10}deg`
+                    `${y * -10}deg`,
                   );
 
                   event.currentTarget.style.setProperty(
                     "--tilt-y",
-                    `${x * 12}deg`
+                    `${x * 12}deg`,
                   );
                 }}
                 onMouseLeave={(event) => {

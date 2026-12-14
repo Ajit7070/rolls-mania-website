@@ -177,7 +177,9 @@
 
   pointer-events: none;
 
-  transition: filter 0.35s ease, transform 0.35s ease;
+  transition:
+    filter 0.35s ease,
+    transform 0.35s ease;
 }
 
 /* =========================================

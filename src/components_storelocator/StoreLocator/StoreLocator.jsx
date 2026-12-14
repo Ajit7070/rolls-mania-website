@@ -68,7 +68,7 @@ const stores = (Array.isArray(storesData) ? storesData : [])
       store.lat >= -90 &&
       store.lat <= 90 &&
       store.lng >= -180 &&
-      store.lng <= 180
+      store.lng <= 180,
   );
 
 export default function StoreLocator() {
@@ -119,7 +119,7 @@ export default function StoreLocator() {
 
   const countries = useMemo(
     () => [...new Set(stores.map((s) => s.country).filter(Boolean))].sort(),
-    []
+    [],
   );
 
   const states = useMemo(
@@ -129,10 +129,10 @@ export default function StoreLocator() {
           stores
             .filter((s) => !country || s.country === country)
             .map((s) => s.state)
-            .filter(Boolean)
+            .filter(Boolean),
         ),
       ].sort(),
-    [country]
+    [country],
   );
 
   const cities = useMemo(
@@ -143,13 +143,13 @@ export default function StoreLocator() {
             .filter(
               (s) =>
                 (!country || s.country === country) &&
-                (!state || s.state === state)
+                (!state || s.state === state),
             )
             .map((s) => s.city)
-            .filter(Boolean)
+            .filter(Boolean),
         ),
       ].sort(),
-    [country, state]
+    [country, state],
   );
 
   const filteredStores = useMemo(() => {
@@ -270,7 +270,7 @@ export default function StoreLocator() {
         if (nearest) {
           setSelectedStore(nearest.store);
           setGeoMessage(
-            `Nearest listed store: ${nearest.store.name}, ${nearest.store.city}.`
+            `Nearest listed store: ${nearest.store.name}, ${nearest.store.city}.`,
           );
         } else {
           setGeoMessage("No store locations are currently available.");
@@ -280,11 +280,11 @@ export default function StoreLocator() {
       },
       () => {
         setGeoMessage(
-          "Unable to detect your location. Please allow location access and try again."
+          "Unable to detect your location. Please allow location access and try again.",
         );
         setLocating(false);
       },
-      { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
+      { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 },
     );
   };
 
@@ -303,8 +303,9 @@ export default function StoreLocator() {
             <span className={styles.eyebrow}>FIND YOUR ROLLS MANIA.</span>
 
             <h1 className={styles.heroTitle}>
-              YOUR FAVOURITE ROLL
-              <span>IS CLOSER THAN YOU THINK.</span>
+              <span className={styles.heroTitleFirst}>YOUR FAVOURITE</span>
+              <span>ROLL IS CLOSER</span>
+              <span>THAN YOU THINK.</span>
             </h1>
 
             <p className={styles.heroDescription}>
@@ -603,7 +604,7 @@ export default function StoreLocator() {
 
                                   scaledSize: new window.google.maps.Size(
                                     20,
-                                    25
+                                    25,
                                   ),
                                   anchor: new window.google.maps.Point(10, 25),
                                 }

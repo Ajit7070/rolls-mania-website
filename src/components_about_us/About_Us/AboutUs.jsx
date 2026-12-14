@@ -182,7 +182,7 @@ export default function AboutUs() {
               start: "top 88%",
               once: true,
             },
-          }
+          },
         );
       });
 
@@ -201,7 +201,7 @@ export default function AboutUs() {
           duration: 1.1,
           delay: 0.15,
           ease: "power3.out",
-        }
+        },
       );
 
       // EXISTING HERO TEXT ENTRANCE — PRESERVED
@@ -216,7 +216,7 @@ export default function AboutUs() {
           x: 0,
           duration: 0.8,
           ease: "power3.out",
-        }
+        },
       );
 
       // EXISTING JOURNEY TIMELINE ANIMATION — PRESERVED
@@ -237,7 +237,7 @@ export default function AboutUs() {
             start: "top 82%",
             once: true,
           },
-        }
+        },
       );
 
       /* JOURNEY BACKGROUND — GSAP PARALLAX */
@@ -245,7 +245,7 @@ export default function AboutUs() {
 
       if (journeySection) {
         const prefersReducedMotion = window.matchMedia(
-          "(prefers-reduced-motion: reduce)"
+          "(prefers-reduced-motion: reduce)",
         ).matches;
 
         if (!prefersReducedMotion) {
@@ -264,7 +264,7 @@ export default function AboutUs() {
                 scrub: 1,
                 invalidateOnRefresh: true,
               },
-            }
+            },
           );
         }
       }
@@ -280,7 +280,7 @@ export default function AboutUs() {
       ];
 
       const foodImages = foodImageClasses.flatMap((className) =>
-        Array.from(root.querySelectorAll(`.${className}`))
+        Array.from(root.querySelectorAll(`.${className}`)),
       );
 
       foodImages.forEach((image) => {
@@ -300,7 +300,7 @@ export default function AboutUs() {
               start: "top 90%",
               once: true,
             },
-          }
+          },
         );
       });
 
@@ -324,7 +324,7 @@ export default function AboutUs() {
           const visual = root.querySelector(
             className.startsWith("aboutHeroFood")
               ? `.${className}`
-              : `.${className}`
+              : `.${className}`,
           );
 
           if (!visual) return;

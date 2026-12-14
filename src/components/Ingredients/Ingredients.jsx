@@ -42,7 +42,7 @@ export default function Ingredients() {
             x: -30,
             duration: 0.55,
           },
-          "-=0.3"
+          "-=0.3",
         )
         .from(
           ".ingredientsTitleLine",
@@ -52,7 +52,7 @@ export default function Ingredients() {
             duration: 0.65,
             stagger: 0.1,
           },
-          "-=0.25"
+          "-=0.25",
         )
         .from(
           ".ingredientsFood",
@@ -63,7 +63,7 @@ export default function Ingredients() {
             duration: 0.9,
             ease: "back.out(1.15)",
           },
-          "-=0.45"
+          "-=0.45",
         )
         .from(
           ".ingredientsInfo",
@@ -72,7 +72,7 @@ export default function Ingredients() {
             x: 35,
             duration: 0.65,
           },
-          "-=0.55"
+          "-=0.55",
         )
         .from(
           ".ingredientsArrow",
@@ -81,7 +81,7 @@ export default function Ingredients() {
             y: -10,
             duration: 0.4,
           },
-          "-=0.2"
+          "-=0.2",
         );
 
       /* =========================================
@@ -184,7 +184,7 @@ export default function Ingredients() {
 
       <div className={styles.background} aria-hidden="true">
         <Image
-          src="/assets/rolls-mania/ingredients/ingredients-background.png"
+          src="/assets/rolls-mania/ingredients/ingredients-background7.png"
           alt=""
           fill
           priority

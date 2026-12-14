@@ -113,7 +113,7 @@ export default function Header() {
               onClick={closeMenu}
             >
               <FiMapPin />
-              OPEN YOUR RM
+              Partner With Us
             </a>
           </nav>
         </div>

@@ -96,7 +96,9 @@
 
   white-space: nowrap;
 
-  transition: color 0.25s ease, transform 0.25s ease;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .navLink::after {
@@ -143,7 +145,7 @@
 
   border-radius: 2px;
 
-  background: var(--rm-green);
+  background: #315d58;
 
   color: #ffffff;
 
@@ -165,7 +167,10 @@
 
   white-space: nowrap;
 
-  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .rmButton:hover {
@@ -319,7 +324,9 @@
 
     opacity: 0;
 
-    transition: grid-template-rows 0.35s ease, opacity 0.25s ease;
+    transition:
+      grid-template-rows 0.35s ease,
+      opacity 0.25s ease;
   }
 
   .mobileNav > nav {
@@ -387,7 +394,7 @@
 
     border-radius: 3px;
 
-    background: var(--rm-green);
+    background: #315d58;
 
     color: #ffffff;
 

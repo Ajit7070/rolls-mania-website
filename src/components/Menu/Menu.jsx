@@ -73,7 +73,7 @@ export default function Menu() {
             y: 25,
             duration: 0.65,
           },
-          "-=0.25"
+          "-=0.25",
         )
         .from(
           ".menuCard",
@@ -85,7 +85,7 @@ export default function Menu() {
             stagger: 0.1,
             ease: "back.out(1.15)",
           },
-          "-=0.3"
+          "-=0.3",
         )
         .from(
           ".menuCta",
@@ -94,7 +94,7 @@ export default function Menu() {
             y: 20,
             duration: 0.55,
           },
-          "-=0.2"
+          "-=0.2",
         );
 
       /* =========================================

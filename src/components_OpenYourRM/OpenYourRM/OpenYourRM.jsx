@@ -110,11 +110,11 @@ export default function OpenYourRM() {
     try {
       sessionStorage.setItem(
         "rollsManiaFranchiseDetails",
-        JSON.stringify({ name, email, phone })
+        JSON.stringify({ name, email, phone }),
       );
     } catch {
       setError(
-        "Your browser could not save these details. Please check your browser settings and try again."
+        "Your browser could not save these details. Please check your browser settings and try again.",
       );
       return;
     }

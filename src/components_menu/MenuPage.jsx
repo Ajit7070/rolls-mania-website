@@ -413,7 +413,7 @@ export default function Menu() {
 
     const ctx = gsap.context(() => {
       const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
+        "(prefers-reduced-motion: reduce)",
       ).matches;
       if (reducedMotion) return;
 
@@ -431,7 +431,7 @@ export default function Menu() {
               start: "top 88%",
               once: true,
             },
-          }
+          },
         );
       });
 
@@ -450,7 +450,7 @@ export default function Menu() {
               start: "top 86%",
               once: true,
             },
-          }
+          },
         );
       });
     }, root);
@@ -484,7 +484,7 @@ export default function Menu() {
 
   const handleCategoryClick = (category) => {
     const selectedSection = sections.find(
-      (section) => section.id === category.id
+      (section) => section.id === category.id,
     );
 
     if (selectedSection) {

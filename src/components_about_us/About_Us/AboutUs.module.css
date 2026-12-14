@@ -77,7 +77,10 @@
   letter-spacing: 0.035em;
   text-decoration: none;
   text-transform: uppercase;
-  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease,
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
     box-shadow 0.25s ease;
 }
 
@@ -114,7 +117,8 @@
   min-height: 560px;
   display: flex;
   align-items: center;
-  background: radial-gradient(
+  background:
+    radial-gradient(
       ellipse at 70% 25%,
       rgba(255, 255, 255, 0.17),
       transparent 42%
@@ -357,7 +361,8 @@
 
 .philosophy {
   padding: 85px 0;
-  background: radial-gradient(ellipse at 12% 50%, #fff 0%, transparent 42%),
+  background:
+    radial-gradient(ellipse at 12% 50%, #fff 0%, transparent 42%),
     var(--about-cream);
 }
 
@@ -416,7 +421,9 @@
   background: rgba(255, 255, 255, 0.84);
   box-shadow: var(--rm-shadow-sm);
   text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .valueCard:hover {
@@ -479,7 +486,8 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.65)),
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.65)),
     url("/assets/rolls-mania/ingredients/ingredients-bg.jpg") center / cover
       no-repeat,
     #161616;
@@ -675,7 +683,9 @@
   background: #fffdfb;
   box-shadow: 0 7px 25px rgba(0, 0, 0, 0.035);
   text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .teamCard:hover {
@@ -748,7 +758,8 @@
 
   /* Food background with a readability overlay */
   background-color: #171717;
-  background-image: linear-gradient(
+  background-image:
+    linear-gradient(
       115deg,
       rgba(0, 0, 0, 0.68) 0%,
       rgba(0, 0, 0, 0.48) 55%,
@@ -878,10 +889,12 @@
 
 .timelineText p {
   margin: 8px 0 0;
-  color: rgba(255, 255, 255, 0.94);
-  font-family: var(--rm-font-body);
-  font-size: 0.79rem;
-  line-height: 1.55;
+  color: #ffffff;
+  font-family: "Lato-Heavy", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
 }
 
 .timelineConnector {
@@ -1644,7 +1657,7 @@
 .aboutPage .sectionLabel,
 .aboutPage .bannerEyebrow {
   font-family: Lato-Heavy, sans-serif;
-  color: rgb(155, 116, 113);
+  color: #fff;
 }
 
 /* All paragraphs */
@@ -1674,13 +1687,14 @@
 
 /* Hero button */
 .aboutPage .hero .darkButton {
-  background: #986868;
+  /* background: #986868; */
+  background: var(--rm-green-dark);
   color: #fff;
 }
 
 .aboutPage .hero .darkButton:hover {
   /* background: rgb(201, 170, 163); */
-  background: rgb(155, 116, 113);
+  background: var(--about-teal-dark);
   color: #fff;
 }
 
@@ -1744,10 +1758,11 @@
    ========================================= */
 
 .aboutPage .hero {
-  background: url("/assets/rolls-mania/aboutus/about-us-hero-bg.png") center
-    center / cover no-repeat;
+  background-image: url("/assets/rolls-mania/aboutus/about-us-hero-bg1.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
-
 /* Remove the old dotted texture */
 .aboutPage .heroTexture {
   display: none;
@@ -1769,7 +1784,7 @@
 
 /* Preserve the reference heading colors */
 .aboutPage .heroTitle .heroLineOne {
-  color: #315d58;
+  color: var(--rm-green);
 }
 
 .aboutPage .heroTitle .heroLineTwo {
@@ -1777,7 +1792,7 @@
 }
 
 .aboutPage .heroTitle .heroLineThree {
-  color: #087e79;
+  color: var(--rm-green);
 }
 
 /* Tablet */
@@ -1895,7 +1910,9 @@
 .foodBannerImage,
 .visionImage,
 .finalCtaImage {
-  transition: filter 0.4s ease, transform 0.4s ease;
+  transition:
+    filter 0.4s ease,
+    transform 0.4s ease;
 }
 
 .storyImage:hover,
@@ -3119,5 +3136,15 @@
   .brandJourneyImage,
   .brandJourneyImageBg {
     transition: none;
+  }
+}
+
+/* =========================================
+   ABOUT US HERO — LARGE SCREENS ONLY
+   ========================================= */
+
+@media (min-width: 1600px) {
+  .aboutPage .hero {
+    background-size: 100% 100%;
   }
 }

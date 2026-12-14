@@ -90,7 +90,7 @@
   color: var(--rm-dark);
 
   font-family: var(--rm-font-display);
-  font-size: clamp(70px, 8.5vw, 124px);
+  font-size: clamp(70px, 7.5vw, 124px);
   font-weight: 700;
   line-height: 0.78;
   letter-spacing: -0.025em;
@@ -131,7 +131,9 @@
   font-weight: 600;
   letter-spacing: 0.04em;
 
-  transition: background var(--rm-transition), color var(--rm-transition),
+  transition:
+    background var(--rm-transition),
+    color var(--rm-transition),
     transform var(--rm-transition);
 }
 
@@ -177,7 +179,9 @@
 
   animation: heroFoodFloat 5s ease-in-out infinite;
 
-  transition: transform 0.25s ease-out, filter 0.3s ease;
+  transition:
+    transform 0.25s ease-out,
+    filter 0.3s ease;
 
   will-change: transform;
 }
@@ -311,8 +315,11 @@
 
   cursor: pointer;
 
-  transition: background var(--rm-transition), border-color var(--rm-transition),
-    color var(--rm-transition), transform var(--rm-transition);
+  transition:
+    background var(--rm-transition),
+    border-color var(--rm-transition),
+    color var(--rm-transition),
+    transform var(--rm-transition);
 }
 
 .categoryButton:hover {
@@ -409,7 +416,9 @@
   background: var(--rm-cream);
   color: var(--rm-dark-rose);
 
-  transition: background var(--rm-transition), color var(--rm-transition),
+  transition:
+    background var(--rm-transition),
+    color var(--rm-transition),
     transform var(--rm-transition);
 }
 
@@ -526,7 +535,9 @@
   font-size: 11px;
   font-weight: 600;
 
-  transition: background var(--rm-transition), transform var(--rm-transition);
+  transition:
+    background var(--rm-transition),
+    transform var(--rm-transition);
 }
 
 .helpButton svg {
@@ -615,7 +626,9 @@
   font-size: 12px;
   font-weight: 600;
 
-  transition: background var(--rm-transition), transform var(--rm-transition);
+  transition:
+    background var(--rm-transition),
+    transform var(--rm-transition);
 }
 
 .bottomCtaButton svg {
@@ -736,14 +749,14 @@
     align-items: flex-start;
   }
 
-  .hero::after {
+  /* .hero::after {
     background: linear-gradient(
       180deg,
       rgba(166, 216, 207, 0.98) 0%,
       rgba(166, 216, 207, 0.94) 43%,
       rgba(166, 216, 207, 0.12) 100%
     );
-  }
+  } */
 
   .heroContent {
     width: 100%;
@@ -1102,7 +1115,10 @@
   text-decoration: none;
   text-transform: uppercase;
 
-  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease,
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
     box-shadow 0.25s ease;
 }
 
@@ -1248,7 +1264,9 @@
 
   animation: sidebarFoodFloat 4.5s ease-in-out infinite;
 
-  transition: transform 0.25s ease-out, filter 0.3s ease;
+  transition:
+    transform 0.25s ease-out,
+    filter 0.3s ease;
 }
 
 .sidebarFood:hover .sidebarFoodImage {
@@ -1384,7 +1402,9 @@
   height: 240px;
   object-fit: contain;
   animation: ctaFoodFloat 4.5s ease-in-out infinite;
-  transition: transform 0.3s ease, filter 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
   filter: drop-shadow(0 12px 16px rgba(30, 30, 30, 0.12));
   will-change: transform;
 }
@@ -1496,4 +1516,15 @@
 
 .bottomCtaTitleRose {
   color: #986868;
+}
+
+/* =========================================
+   FAQ HERO — LARGE SCREENS ONLY
+   ========================================= */
+
+@media (min-width: 1600px) {
+  .faqPage .heroBackground {
+    background-size: 100% 100%;
+    background-position: center center;
+  }
 }

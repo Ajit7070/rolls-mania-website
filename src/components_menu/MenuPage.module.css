@@ -156,7 +156,10 @@
   line-height: 1;
   text-decoration: none;
   text-transform: uppercase;
-  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .heroButton {
@@ -195,7 +198,8 @@
   width: 100%;
   aspect-ratio: 1 / 1;
   border-radius: 50%;
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 50% 45%,
       rgba(255, 255, 255, 0.92) 0 26%,
       transparent 27%
@@ -234,7 +238,8 @@
 .heroFood {
   aspect-ratio: 1 / 0.88;
   border-radius: 48% 52% 46% 54%;
-  background: radial-gradient(
+  background:
+    radial-gradient(
       ellipse at 50% 54%,
       rgba(255, 255, 255, 0.2),
       transparent 55%
@@ -393,7 +398,10 @@
   border-radius: 50%;
   background: var(--menu-cream);
   box-shadow: 0 5px 17px rgba(0, 0, 0, 0.11);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .categoryImage {
@@ -562,7 +570,10 @@
   color: var(--rm-dark);
   box-shadow: var(--rm-shadow-sm);
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .railArrow:hover {
@@ -584,14 +595,17 @@
 
 .itemVisual .foodPlaceholder {
   border: 1px solid rgba(151, 83, 76, 0.1);
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 50% 50%,
       rgba(255, 255, 255, 0.96) 0 30%,
       transparent 31%
     ),
     linear-gradient(135deg, #fff2dc, #f6d6b7);
   box-shadow: 0 8px 18px rgba(90, 45, 25, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .menuItem h3 {
@@ -619,7 +633,9 @@
   border-radius: var(--rm-radius-lg);
   background: #fff;
   box-shadow: var(--rm-shadow-sm);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .featuredCard:hover {
@@ -652,7 +668,9 @@
   border-radius: var(--rm-radius-lg);
   background: #fff;
   box-shadow: 0 5px 18px rgba(0, 0, 0, 0.035);
-  transition: transform 0.28s ease, box-shadow 0.28s ease,
+  transition:
+    transform 0.28s ease,
+    box-shadow 0.28s ease,
     border-color 0.28s ease;
 }
 
@@ -709,7 +727,8 @@
   overflow: hidden;
   padding: 35px 42px;
   border-radius: var(--rm-radius-lg);
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 76% 50%,
       rgba(241, 29, 39, 0.65),
       transparent 34%
@@ -775,7 +794,8 @@
 .bannerFood .foodPlaceholder {
   width: min(100%, 365px);
   border: 5px solid rgba(255, 255, 255, 0.15);
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 50% 50%,
       rgba(255, 255, 255, 0.9) 0 26%,
       transparent 27%
@@ -1476,8 +1496,12 @@
 
   cursor: pointer;
 
-  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease,
-    transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 /* Primary button — matching About Us brown CTA */
@@ -2126,7 +2150,10 @@
 
   cursor: pointer;
 
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .menuModalClose svg {
@@ -2168,7 +2195,9 @@
 
   box-shadow: 0 5px 18px rgba(0, 0, 0, 0.035);
 
-  transition: transform 0.25s ease, box-shadow 0.25s ease,
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
     border-color 0.25s ease;
 }
 
@@ -2393,7 +2422,9 @@
   object-fit: contain;
 
   filter: drop-shadow(0 18px 22px rgba(45, 20, 15, 0.16));
-  transition: transform 0.25s ease-out, filter 0.3s;
+  transition:
+    transform 0.25s ease-out,
+    filter 0.3s;
   animation: finalCtaFoodFloat 4.5s ease-in-out infinite;
 }
 
@@ -2490,3 +2521,39 @@
   color: #111111 !important;
   stroke: #111111 !important;
 } */
+
+/* MENU HERO — LARGE TWO-LINE HEADING */
+
+@media (min-width: 768px) {
+  .menuPage .heroInner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 25px;
+  }
+
+  .menuPage .heroCopy {
+    max-width: 560px;
+    width: 100%;
+  }
+
+  .menuPage .heroTitle {
+    font-size: clamp(3rem, 5vw, 4.8rem) !important;
+    line-height: 0.88 !important;
+    margin: 17px 0 20px;
+  }
+
+  .menuPage .heroTitle > span {
+    display: block;
+    white-space: nowrap;
+  }
+}
+
+/* =========================================
+   MENU HERO — LARGE SCREENS ONLY
+   ========================================= */
+
+@media (min-width: 1600px) {
+  .menuPage .hero {
+    background-size: 100% 100%;
+    background-position: center center;
+  }
+}

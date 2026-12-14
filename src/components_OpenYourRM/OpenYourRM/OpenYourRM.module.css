@@ -99,11 +99,12 @@
   margin: 20px 0 18px;
   color: #fff;
   font-family: PassionOne-Bold, sans-serif;
-  font-size: clamp(3.6rem, 5.7vw, 6.4rem);
+  font-size: clamp(2.8rem, 4.5vw, 5rem);
   font-weight: 700;
-  line-height: 0.88;
+  line-height: 0.9;
   letter-spacing: -0.02em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .heroTitle span {
@@ -141,7 +142,10 @@
   text-decoration: none;
   text-transform: uppercase;
   cursor: pointer;
-  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .heroButton > span {
@@ -391,6 +395,8 @@
   .heroTitle {
     margin: 18px 0;
     font-size: clamp(43px, 10.5vw, 68px);
+    /* font-size: clamp(32px, 8vw, 55px); */
+
     line-height: 0.9;
   }
 
@@ -451,7 +457,8 @@
   }
 
   .heroTitle {
-    font-size: clamp(39px, 11vw, 55px);
+    /* font-size: clamp(39px, 11vw, 55px); */
+    font-size: clamp(32px, 8vw, 55px);
   }
 
   .heroDescription {
@@ -669,7 +676,10 @@
   font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
-  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease,
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
     transform 0.25s ease;
 }
 
@@ -730,7 +740,9 @@
   border-radius: 11px;
   background: #ffffff;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.025);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .enquiryField:focus-within {
@@ -802,8 +814,11 @@
   font-weight: 700;
   line-height: 1.4;
   text-align: left;
-  transition: background 0.25s ease, border-color 0.25s ease,
-    transform 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .enquirySubmit > span:first-child {
@@ -1662,5 +1677,17 @@
   .opportunityVisual img {
     width: 95%;
     max-width: 420px;
+  }
+}
+
+/* =========================================
+   OPEN YOUR RM HERO — LARGE SCREENS ONLY
+   ========================================= */
+
+@media screen and (min-width: 1600px) {
+  .page .hero {
+    background-size: 100% 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
   }
 }
