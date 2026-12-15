@@ -99,7 +99,7 @@ export default function Footer() {
       {/* BACKGROUND */}
       <div className={styles.background} aria-hidden="true">
         <Image
-          src="/assets/rolls-mania/footer/footer-bg4.png"
+          src="/assets/rolls-mania/footer/footer-bg9.png"
           alt=""
           fill
           sizes="100vw"

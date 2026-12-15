@@ -746,7 +746,8 @@
 @media (max-width: 767px) {
   .ingredients {
     position: relative;
-    overflow: hidden;
+    z-index: 2;
+    overflow: visible;
 
     background-image: url("/assets/rolls-mania/ingredients/ingredients-bg4.png");
     background-repeat: no-repeat;
@@ -754,7 +755,6 @@
     background-size: 100% 100%;
   }
 
-  /* Hide the existing desktop background ONLY on mobile */
   .background {
     display: none;
   }

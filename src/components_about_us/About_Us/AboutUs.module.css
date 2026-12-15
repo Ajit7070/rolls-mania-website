@@ -930,7 +930,7 @@
 
   /* Torn-paper background */
   /* background-color: #986868; */
-  background-image: url("/assets/rolls-mania/aboutus/journey-bg1.png");
+  background-image: url("/assets/rolls-mania/aboutus/journey-bg2.png");
   background-repeat: no-repeat;
   background-position: center center;
   /* background-size: 100% 100%; */
@@ -1657,7 +1657,13 @@
 .aboutPage .sectionLabel,
 .aboutPage .bannerEyebrow {
   font-family: Lato-Heavy, sans-serif;
-  color: #fff;
+  /* color: #fff; */
+  color: var(--about-red);
+}
+
+/* About Us Hero — ROLLIN' GOODNESS only */
+.aboutPage .hero .eyebrow {
+  color: #ffffff;
 }
 
 /* All paragraphs */
@@ -1688,13 +1694,13 @@
 /* Hero button */
 .aboutPage .hero .darkButton {
   /* background: #986868; */
-  background: var(--rm-green-dark);
+  background: var(--about-teal-dark);
   color: #fff;
 }
 
 .aboutPage .hero .darkButton:hover {
   /* background: rgb(201, 170, 163); */
-  background: var(--about-teal-dark);
+  background: var(--rm-green-dark);
   color: #fff;
 }
 
@@ -1758,7 +1764,7 @@
    ========================================= */
 
 .aboutPage .hero {
-  background-image: url("/assets/rolls-mania/aboutus/about-us-hero-bg1.png");
+  background-image: url("/assets/rolls-mania/aboutus/about-us-hero-bg2.png");
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
