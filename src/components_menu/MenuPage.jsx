@@ -23,80 +23,107 @@ const menuCategories = [
     label: "New Arrivals",
     short: "New Arrivals",
     alt: "New arrival signature rolls",
+    image: "/assets/rolls-mania/menu_page/menu-categories/01-new-arrivals.jpg",
   },
   {
     id: "crunchy-wraps",
     label: "Exclusive Crunchy Wraps",
     short: "Crunchy Wraps",
     alt: "Exclusive crunchy wraps",
+    image: "/assets/rolls-mania/menu_page/menu-categories/02-crunchy-wraps.jpg",
   },
   {
     id: "pocket-friendly",
     label: "Pocket Friendly Bites",
     short: "Pocket Bites",
     alt: "Pocket friendly rolls and bites",
+    image: "/assets/rolls-mania/menu_page/menu-categories/03-pocket-bites.jpg",
   },
   {
     id: "fusion-bites",
     label: "Popular Fusion Bites",
     short: "Fusion Bites",
     alt: "Popular fusion rolls",
+    image: "/assets/rolls-mania/menu_page/menu-categories/04-fusion-bites.jpg",
   },
   {
     id: "spicy-delight",
     label: "Spicy Delight",
     short: "Spicy Delight",
     alt: "Spicy signature rolls",
+    image: "/assets/rolls-mania/menu_page/menu-categories/05-spicy-delight.jpg",
   },
   {
     id: "all-day-bites",
     label: "All Day Bites",
     short: "All Day Bites",
     alt: "All day favourite rolls",
+    image: "/assets/rolls-mania/menu_page/menu-categories/06-all-day-bites.jpg",
   },
   {
     id: "king-size-bites",
     label: "King Size Bites",
     short: "King Size Bites",
     alt: "King size loaded rolls",
+    image:
+      "/assets/rolls-mania/menu_page/menu-categories/07-king-size-bites.jpg",
   },
   {
     id: "meal-boxes",
     label: "Meal Box & Rice Bowls",
     short: "Meal Boxes",
     alt: "Meal boxes and rice bowls",
+    image: "/assets/rolls-mania/menu_page/menu-categories/08-meal-boxes.png",
   },
   {
     id: "saver-mania",
     label: "Saver Mania",
     short: "Saver Mania",
     alt: "Saver Mania meal combinations",
+    image: "/assets/rolls-mania/menu_page/menu-categories/09-saver-mania.jpg",
   },
   {
     id: "upgrade-your-roll",
     label: "Upgrade Your Roll",
     short: "Upgrades",
     alt: "Dips and extras to upgrade a roll",
+    image: "/assets/rolls-mania/menu_page/menu-categories/10-upgrades.jpg",
   },
-  { id: "brew", label: "Brew", short: "Brew", alt: "Cold drinks and frappes" },
+  {
+    id: "brew",
+    label: "Brew",
+    short: "Brew",
+    alt: "Cold drinks and frappes",
+    image: "/assets/rolls-mania/menu_page/menu-categories/11-brew.jpg",
+  },
   {
     id: "fries-mania",
     label: "Fries Mania",
     short: "Fries Mania",
     alt: "Loaded fries",
+    image: "/assets/rolls-mania/menu_page/menu-categories/12-fries-mania.png",
   },
-  { id: "sides", label: "Sides", short: "Sides", alt: "Sides and snacks" },
+  {
+    id: "sides",
+    label: "Sides",
+    short: "Sides",
+    alt: "Sides and snacks",
+    image: "/assets/rolls-mania/menu_page/menu-categories/13-sides.png",
+  },
   {
     id: "make-it-a-meal",
     label: "Make It A Meal",
     short: "Make It A Meal",
     alt: "Drink and fries meal add-ons",
+    image:
+      "/assets/rolls-mania/menu_page/menu-categories/14-make-it-a-meal.jpg",
   },
   {
     id: "combos",
     label: "Combos",
     short: "Combos",
     alt: "Rolls Mania combo meals",
+    image: "/assets/rolls-mania/menu_page/menu-categories/15-combos.jpg",
   },
 ];
 
@@ -362,17 +389,259 @@ function FoodPlaceholder({ name, className = "" }) {
 }
 
 const menuItemImages = {
+  // =========================================
+  // 01. NEW ARRIVALS
+  // =========================================
+  "Amritsari Chole Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -9.jpg",
+  "Rajma Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -10.jpg",
+  "Harabara Kebab Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -11.jpg",
+  "Chicken Seekh Kebab Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -12.jpg",
+  "Chicken Kathi Kebab Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -13.jpg",
+  "Tandoori Chicken Tikka Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -14.jpg",
+  "Chicken Tikka Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -15.jpg",
+  "Mutton Seekh Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -16.jpg",
+  "Mutton Kheema Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -17.jpg",
+  "Mutton Galouti Roll":
+    "/assets/rolls-mania/menu_page/category-menus/new-arrivals/IMG -18.jpg",
+
+  // =========================================
+  // 02. EXCLUSIVE CRUNCHY WRAPS
+  // =========================================
+  "Veg Crunchy Wrap":
+    "/assets/rolls-mania/menu_page/category-menus/crunchy-wraps/IMG -28.jpg",
+  "Chicken Crunchy Wrap":
+    "/assets/rolls-mania/menu_page/category-menus/crunchy-wraps/IMG -30.jpg",
+
+  // =========================================
+  // 03. POCKET FRIENDLY BITES
+  // =========================================
+  "Aloo Fry Roll":
+    "/assets/rolls-mania/menu_page/category-menus/pocket-friendly/IMG -37.jpg",
+  "Aloo Chilly Roll":
+    "/assets/rolls-mania/menu_page/category-menus/pocket-friendly/IMG -38.jpg",
+  "Mix Veg Roll":
+    "/assets/rolls-mania/menu_page/category-menus/pocket-friendly/IMG -39.jpg",
+  "Egg Omelette Roll":
+    "/assets/rolls-mania/menu_page/category-menus/pocket-friendly/IMG -40.jpg",
+  "Double Egg Omelette Roll":
+    "/assets/rolls-mania/menu_page/category-menus/pocket-friendly/IMG -41.jpg",
+
+  // =========================================
+  // 04. POPULAR FUSION BITES
+  // =========================================
+  "Aloo Cheese Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -1.jpg",
+  "Veg Cheese Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -2.jpg",
+  "Veg Paneer Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -3.jpg",
+  "Cheesy Corn Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -4.jpg",
+  "Paneer Mayonnaise Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -5.jpg",
+  "Paneer Mughlai Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -6.jpg",
+  "Soya Chaap Mughlai Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -7.jpg",
+  "Chicken Cheese Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -8.jpg",
+  "Chicken Mayonnaise Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -42.jpg",
+  "Chicken Mughlai Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -43.jpg",
+  "Cheesy BBQ Chicken Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -44.jpg",
+  "Cheesy BBQ Paneer Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -45.jpg",
+  "Butter Chicken Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -46.jpg",
+  "Paneer Makhani Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -47.jpg",
+  "Soya Chaap Makhani Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -48.jpg",
+  "Cheesy BBQ Soya Chaap Roll":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -49.jpg",
+
+  // =========================================
+  // 05. SPICY DELIGHT
+  // =========================================
+  "Mushroom Chilly Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -32.jpg",
+  "Cheese Chilly Manchurian Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -33.jpg",
+  "Paneer Chilly Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -34.jpg",
+  "Paneer Bhuna Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -35.jpg",
+  "Soya Chaap Bhuna Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -36.jpg",
+  "Chicken Chilly Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -33.jpg",
+  "Chicken Bhuna Roll":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -35.jpg",
+
+  // =========================================
+  // 06. ALL DAY BITES
+  // =========================================
+  "Paneer Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -19.jpg",
+  "Soya Chaap Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -20.jpg",
+  "Mushroom Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -21.jpg",
+  "Cheese Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -22.jpg",
+  "Paneer Hot Garlic Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -23.jpg",
+  "Paneer Hariyali Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -24.jpg",
+  "Chicken Fry Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -25.jpg",
+  "Chicken Kheema Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -26.jpg",
+  "Chicken Hot Garlic Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -27.jpg",
+  "Chicken Hariyali Roll":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -24.jpg",
+
+  // =========================================
+  // 07. KING SIZE BITES
+  // =========================================
+  "Paneer Cheese Masala Roll":
+    "/assets/rolls-mania/menu_page/category-menus/king-size-bites/IMG -51.jpg",
+  "Double Omelette Chicken Roll":
+    "/assets/rolls-mania/menu_page/category-menus/king-size-bites/IMG -52.jpg",
+  "Double Chicken Roll":
+    "/assets/rolls-mania/menu_page/category-menus/king-size-bites/IMG -53.jpg",
+  "Double Chicken Omelette Roll":
+    "/assets/rolls-mania/menu_page/category-menus/king-size-bites/IMG -54.jpg",
+  "Double Omelette Double Chicken Roll":
+    "/assets/rolls-mania/menu_page/category-menus/king-size-bites/IMG -55.jpg",
+
+  // =========================================
+  // 08. MEAL BOX & RICE BOWLS
+  // =========================================
+  "Amritsari Chole Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Rajma Masala Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Paneer Mughlai Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-paneer.png",
+  "Paneer Bhuna Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-paneer.png",
+  "Paneer Makhani Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-paneer.png",
+  "Chicken Kheema Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Chicken Mughlai Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Chicken Bhuna Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Butter Chicken Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Mutton Galouti Meal Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+
+  "Amritsari Chole Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Rajma Masala Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Dal Makhani Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Paneer Bhuna Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-paneer.png",
+  "Paneer Makhani Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-paneer.png",
+  "Chicken Bhuna Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Butter Chicken Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+  "Mutton Galouti Rice Box":
+    "/assets/rolls-mania/menu_page/category-menus/meal-boxes/meal-box-general.png",
+
+  // =========================================
+  // 09. SAVER MANIA
+  // Reusing existing roll photographs temporarily
+  // =========================================
+  "Paneer Masala Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/all-day-bites/IMG -19.jpg",
+  "Paneer Mughlai Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -6.jpg",
+  "Paneer Chilli Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -34.jpg",
+  "Cheesy BBQ Paneer Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -45.jpg",
+  "Chicken Chilli Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -33.jpg",
+  "Chicken Mughlai Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -43.jpg",
+  "Chicken Bhuna Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/spicy-delight/IMG -35.jpg",
+  "Butter Chicken Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -46.jpg",
+  "Cheesy BBQ Chicken Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -44.jpg",
+  "Paneer Masala Roll + Cheesy BBQ Paneer Roll Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -45.jpg",
+  "Paneer Mughlai Roll + Paneer Chilli Roll Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -6.jpg",
+  "Chicken Mughlai Roll + Cheesy BBQ Chicken Roll Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -44.jpg",
+  "Chicken Bhuna Roll + Butter Chicken Roll Saver Mania":
+    "/assets/rolls-mania/menu_page/category-menus/fusion-bites/IMG -46.jpg",
+
+  // =========================================
+  // 10. UPGRADE YOUR ROLL
+  // Keep placeholders until suitable photos arrive
+
+  // =========================================
+  // 11. BREW
+  // =========================================
   "Iced Tea (Peach / Lemon)":
-    "/assets/rolls-mania/menu_page/brew/lemon-iced-tea.jpg",
+    "/assets/rolls-mania/menu_page/category-menus/brew/Social M - 26.jpg",
 
-  "Cold Coffee": "/assets/rolls-mania/menu_page/brew/cold-coffee.jpg",
+  "Cold Coffee":
+    "/assets/rolls-mania/menu_page/category-menus/brew/cold coffee.jpg",
 
-  "Blue Lagoon": "/assets/rolls-mania/menu_page/brew/blue-lagoon.jpg",
-
-  "Mint Mojito": "/assets/rolls-mania/menu_page/brew/mint-mojito.jpg",
+  "Blue Lagoon":
+    "/assets/rolls-mania/menu_page/category-menus/brew/PHOTO-26.jpg",
 
   "Strawberry Frappe":
-    "/assets/rolls-mania/menu_page/brew/strawberry-frappe.jpg",
+    "/assets/rolls-mania/menu_page/category-menus/brew/Social M - 23.jpg",
+
+  // Other Brew items will use placeholders.
+
+  // =========================================
+  // 12. FRIES MANIA
+  // =========================================
+  "French Fries":
+    "/assets/rolls-mania/menu_page/category-menus/fries-mania/no background.png",
+
+  "Peri Peri Fries":
+    "/assets/rolls-mania/menu_page/category-menus/fries-mania/fries.png",
+
+  // Other Fries Mania items will use placeholders.
+
+  // =========================================
+  // 13. SIDES
+  // Keep placeholders until suitable photos arrive.
+
+  // =========================================
+  // 14. MAKE IT A MEAL
+  // Keep placeholders until suitable photos arrive.
+
+  // =========================================
+  // 15. COMBOS
+  // Keep placeholders until suitable photos arrive.
 };
 
 function MenuItem({ item, index }) {
@@ -610,21 +879,14 @@ export default function Menu() {
                 aria-label={`Open ${category.label} menu`}
               >
                 <span className={styles.categoryImageWrap}>
-                  {category.id === "brew" ? (
-                    <Image
-                      src="/assets/rolls-mania/menu_page/brew/brew-category.jpg"
-                      alt="Rolls Mania drinks collection"
-                      width={500}
-                      height={375}
-                      className={styles.categoryPhoto}
-                      unoptimized
-                    />
-                  ) : (
-                    <FoodPlaceholder
-                      name={category.alt}
-                      className={styles.categoryImage}
-                    />
-                  )}
+                  <Image
+                    src={category.image}
+                    alt={category.alt}
+                    width={500}
+                    height={500}
+                    className={styles.categoryPhoto}
+                    unoptimized
+                  />
 
                   <span className={styles.categoryNumber}>
                     {String(index + 1).padStart(2, "0")}

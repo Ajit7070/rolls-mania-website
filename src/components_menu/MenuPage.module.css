@@ -371,8 +371,9 @@
 
 .categoryGrid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 27px 22px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 38px 28px;
+  justify-items: center;
 }
 
 .categoryButton {
@@ -392,8 +393,11 @@
 .categoryImageWrap {
   position: relative;
   display: block;
-  width: clamp(92px, 10vw, 132px);
-  aspect-ratio: 1;
+  flex: 0 0 auto;
+  width: clamp(150px, 14vw, 190px);
+  height: clamp(150px, 14vw, 190px);
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
   border: 3px solid #fff;
   border-radius: 50%;
   background: var(--menu-cream);
@@ -458,11 +462,24 @@
 }
 
 /* Brew category photo */
-.categoryPhoto {
+/* .categoryPhoto {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border-radius: 50%;
+} */
+
+/* Category food photographs */
+.categoryPhoto {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  display: block;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  object-fit: cover;
+  object-position: center;
   border-radius: 50%;
 }
 
@@ -899,12 +916,13 @@
   }
 
   .categoryGrid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 24px 14px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px 18px;
   }
 
   .categoryImageWrap {
-    width: clamp(82px, 10vw, 112px);
+    width: clamp(125px, 14vw, 160px);
+    height: clamp(125px, 14vw, 160px);
   }
 
   .itemsGrid {
@@ -932,11 +950,12 @@
 
   .categoryGrid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 24px 12px;
+    gap: 28px 14px;
   }
 
   .categoryImageWrap {
-    width: clamp(82px, 13vw, 112px);
+    width: clamp(110px, 16vw, 145px);
+    height: clamp(110px, 16vw, 145px);
   }
 
   .featuredTrack {
@@ -1042,13 +1061,13 @@
   }
 
   .categoryGrid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px 7px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 12px;
   }
 
   .categoryImageWrap {
-    width: clamp(64px, 17vw, 104px);
-    border-width: 2px;
+    width: clamp(115px, 32vw, 145px);
+    height: clamp(115px, 32vw, 145px);
   }
 
   .categoryNumber {
@@ -1249,12 +1268,13 @@
 
 @media (max-width: 420px) {
   .categoryGrid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px 6px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 8px;
   }
 
   .categoryImageWrap {
-    width: clamp(76px, 23vw, 100px);
+    width: clamp(110px, 37vw, 135px);
+    height: clamp(110px, 37vw, 135px);
   }
 
   .categoryName {
@@ -2207,26 +2227,153 @@
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
 }
 
-/* Existing MenuItem component inside the popup */
+/* =========================================
+   POPUP MENU CARDS — FULL IMAGE WITH OVERLAY
+   ========================================= */
+
+.menuModalItem {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 1 / 1.05;
+  padding: 0;
+  overflow: hidden;
+
+  border: 1px solid rgba(152, 104, 104, 0.14);
+  border-radius: 14px;
+
+  background: #241a16;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.menuModalItem:hover {
+  transform: translateY(-4px);
+  border-color: rgba(152, 104, 104, 0.4);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+/* Image fills the complete card */
+
+.menuModalItem .menuItem {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: left;
+}
 
 .menuModalItem .itemVisual {
-  max-width: 180px;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
 }
+
+/* Actual food image */
+
+.menuModalItem .menuItemPhoto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+
+  transition: transform 0.5s ease;
+}
+
+.menuModalItem:hover .menuItemPhoto {
+  transform: scale(1.05);
+}
+
+/* Fallback placeholder also fills the card */
 
 .menuModalItem .foodPlaceholder {
-  aspect-ratio: 1 / 0.92;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
 }
+
+/* Bottom gradient over the photograph */
+
+.menuModalItem::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 35%,
+    rgba(0, 0, 0, 0.18) 55%,
+    rgba(0, 0, 0, 0.82) 100%
+  );
+}
+
+/* Dish name */
 
 .menuModalItem .menuItem h3 {
+  position: relative;
+  z-index: 2;
+
+  margin: 0;
+  padding: 0 17px;
+
+  color: #fff;
   font-family: PassionOne-Bold, sans-serif;
-  /* font-family: Lato-Heavy, sans-serif; */
-  font-size: 1rem;
-  line-height: 1.3;
-  color: #986868;
+  font-size: 1.25rem;
+  line-height: 1.15;
+  text-align: left;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
 }
 
+/* Egg availability */
+
 .menuModalItem .eggNote {
-  font-size: 0.72rem;
+  position: relative;
+  z-index: 2;
+
+  margin: 6px 0 17px;
+  padding: 0 17px;
+
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+  .menuModalItem {
+    aspect-ratio: 1 / 1.12;
+  }
+
+  .menuModalItem .menuItem h3 {
+    padding-inline: 11px;
+    font-size: 1rem;
+  }
+
+  .menuModalItem .eggNote {
+    padding-inline: 11px;
+    margin-bottom: 12px;
+  }
 }
 
 /* Popup animations */
@@ -2556,4 +2703,32 @@
     background-size: 100% 100%;
     background-position: center center;
   }
+}
+
+@media (max-width: 600px) {
+  .menuModalItem .itemVisual {
+    height: 145px;
+  }
+}
+
+/* FIX: Make popup food images fill the complete card */
+
+.menuPage .menuModalItem .itemVisual {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  max-width: none;
+  height: 100%;
+
+  margin: 0;
+  overflow: hidden;
+}
+
+.menuPage .menuModalItem .menuItemPhoto {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
 }
