@@ -152,7 +152,7 @@ export default function OpenYourRM() {
           {/* RIGHT SIDE — NEW FOOD IMAGE */}
           <div className={styles.heroFoodMotion} aria-hidden="true">
             <img
-              src="/assets/rolls-mania/openyourrm/openyourrm-hero-food.png"
+              src="/assets/rolls-mania/openyourrm/openyourrm-hero-food1.png"
               alt=""
               className={styles.heroFoodImage}
               draggable="false"

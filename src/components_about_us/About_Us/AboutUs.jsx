@@ -413,7 +413,7 @@ export default function AboutUs() {
 
           <div className={`${styles.heroVisual} aboutHeroFood`}>
             <Image
-              src={`${ASSETS}/about-us-hero-food.png`}
+              src={`${ASSETS}/about-us-hero-food1.png`}
               alt="Rolls Mania rolls, fries and signature food packaging"
               width={1450}
               height={1050}
@@ -456,7 +456,7 @@ export default function AboutUs() {
         <div className={`rm-container ${styles.storyGrid}`}>
           <div className={styles.storyVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/who-we-are-food3.png`}
+              src={`${ASSETS}/who-we-are-food6.png`}
               alt="A customer enjoying a Rolls Mania roll"
               width={1450}
               height={1050}
@@ -527,7 +527,7 @@ export default function AboutUs() {
         <div className={`rm-container ${styles.philosophyGrid}`}>
           <div className={styles.philosophyVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/philosophy-food.png`}
+              src={`${ASSETS}/philosophy-food2.png`}
               alt="A freshly prepared roll held in hand against a red brush circle"
               width={1200}
               height={1200}
@@ -627,7 +627,7 @@ export default function AboutUs() {
         <div className={`rm-container ${styles.visionGrid}`}>
           <div className={styles.visionVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/ourvision-food.png`}
+              src={`${ASSETS}/ourvision-food1.png`}
               alt="Rolls Mania signature rolls and snacks"
               width={1450}
               height={1050}
