@@ -1,0 +1,520 @@
+/* =========================================
+   ROLLS MANIA
+   CUSTOMER FAVOURITES
+   ========================================= */
+
+.favorites {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 85px;
+  background: var(--rm-white);
+  overflow: hidden;
+}
+
+/* =========================================
+   HEADING
+   ========================================= */
+/* =========================================
+   HEADING OVER CAROUSEL
+   ========================================= */
+
+.heading {
+  position: absolute;
+  z-index: 4;
+
+  top: 45px;
+  left: 8%;
+
+  width: min(750px, 80%);
+  margin: 0;
+
+  text-align: left;
+}
+
+.label {
+  margin: 0 0 8px;
+
+  color: #ffffff;
+
+  font-family: var(--rm-font-heading);
+  font-size: 17px;
+  font-weight: 900;
+
+  letter-spacing: 0.04em;
+}
+
+.title {
+  max-width: 750px;
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: var(--rm-font-display);
+  font-size: clamp(2.8rem, 4.5vw, 4.5rem);
+  font-weight: 700;
+
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  max-width: 580px;
+  margin: 13px 0 0;
+
+  color: rgba(255, 255, 255, 0.95);
+
+  font-family: var(--rm-font-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+/* =========================================
+   CAROUSEL
+   ========================================= */
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: clamp(480px, 55vw, 700px);
+  overflow: hidden;
+  background: #3c302b;
+}
+
+/* =========================================
+   SLIDE
+   ========================================= */
+
+.slide {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  animation: slideReveal 0.8s ease both;
+}
+
+.slideImage {
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.015);
+  animation: imageReveal 5.5s ease both;
+}
+
+@keyframes slideReveal {
+  from {
+    opacity: 0.4;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes imageReveal {
+  from {
+    transform: scale(1.045);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   BOTTOM GRADIENT
+   ========================================= */
+
+.gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(20, 13, 10, 0.88) 0%,
+    rgba(20, 13, 10, 0.58) 25%,
+    rgba(20, 13, 10, 0.12) 55%,
+    transparent 75%
+  );
+}
+
+/* =========================================
+   PRODUCT CONTENT
+   ========================================= */
+
+.productContent {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  width: 100%;
+  padding: 55px 8% 55px;
+}
+
+.productInfo {
+  max-width: 620px;
+  color: #ffffff;
+}
+
+.foodType {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 13px;
+
+  font-family: var(--rm-font-heading);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.foodType span {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid currentColor;
+  position: relative;
+}
+
+.foodType span::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  top: 2.5px;
+  left: 2.5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.veg {
+  color: #72d7a1;
+}
+
+.nonVeg {
+  color: #ff8e8e;
+}
+
+.productInfo h3 {
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--rm-font-display);
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  font-weight: 700;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.productInfo p {
+  max-width: 460px;
+  margin: 14px 0 24px;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: var(--rm-font-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.orderButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  min-width: 155px;
+  height: 44px;
+  padding: 0 20px;
+
+  background: #c9aaa3;
+  color: #ffffff;
+  border: 1px solid #c9aaa3;
+  border-radius: 3px;
+
+  font-family: var(--rm-font-heading);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.orderButton:hover {
+  background: #ffffff;
+  color: var(--rm-green);
+  border-color: #ffffff;
+}
+
+.orderButton span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.orderButton:hover span {
+  transform: translateX(4px);
+}
+
+/* =========================================
+   SLIDE COUNT
+   ========================================= */
+
+.slideCount {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 4px;
+
+  color: #ffffff;
+  font-family: var(--rm-font-heading);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.countDivider {
+  opacity: 0.5;
+}
+
+/* =========================================
+   NAVIGATION ARROWS
+   ========================================= */
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  transform: translateY(-50%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: var(--rm-green);
+  color: var(--rm-white);
+  border: none;
+  border-radius: 50%;
+
+  font-size: 23px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.arrow:hover {
+  background: var(--rm-white);
+  color: var(--rm-green);
+}
+
+.prev {
+  left: 30px;
+}
+
+.next {
+  right: 30px;
+}
+
+/* =========================================
+   PAGINATION DOTS
+   ========================================= */
+
+.dots {
+  position: absolute;
+  z-index: 6;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.activeDot {
+  width: 27px;
+  background: #ffffff;
+}
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 991px) {
+  .favorites {
+    padding: 60px 0 70px;
+  }
+  /* 
+  .heading {
+    width: calc(100% - 60px);
+  } */
+  .heading {
+    top: 35px;
+    left: 7%;
+    width: 85%;
+  }
+
+  .title {
+    font-size: clamp(2.5rem, 5.5vw, 3.8rem);
+  }
+
+  .carousel {
+    height: 540px;
+  }
+
+  .productContent {
+    padding: 45px 7% 55px;
+  }
+
+  .productInfo h3 {
+    font-size: clamp(2.7rem, 6vw, 4rem);
+  }
+
+  .arrow {
+    width: 42px;
+    height: 42px;
+  }
+
+  .prev {
+    left: 18px;
+  }
+
+  .next {
+    right: 18px;
+  }
+}
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 767px) {
+  .favorites {
+    padding: 45px 0 55px;
+  }
+
+  .heading {
+    top: 28px;
+    left: 22px;
+    width: calc(100% - 44px);
+  }
+
+  .label {
+    font-size: 13px;
+  }
+
+  .title {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+    line-height: 1;
+  }
+
+  .subtitle {
+    margin-top: 9px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .carousel {
+    height: 520px;
+  }
+
+  .slideImage {
+    object-position: center;
+  }
+
+  .gradient {
+    background: linear-gradient(
+      to top,
+      rgba(20, 13, 10, 0.9) 0%,
+      rgba(20, 13, 10, 0.58) 35%,
+      rgba(20, 13, 10, 0.08) 70%,
+      transparent 100%
+    );
+  }
+
+  .productContent {
+    padding: 45px 25px 65px;
+  }
+
+  .productInfo {
+    max-width: 100%;
+  }
+
+  .productInfo h3 {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .productInfo p {
+    font-size: 13px;
+    margin: 12px 0 19px;
+  }
+
+  .slideCount {
+    display: none;
+  }
+
+  .arrow {
+    top: 42%;
+    width: 36px;
+    height: 36px;
+    font-size: 19px;
+  }
+
+  .prev {
+    left: 12px;
+  }
+
+  .next {
+    right: 12px;
+  }
+
+  .dots {
+    bottom: 23px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 400px) {
+  .carousel {
+    height: 460px;
+  }
+
+  .productContent {
+    padding-inline: 20px;
+  }
+
+  .productInfo h3 {
+    font-size: 2.5rem;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .slide,
+  .slideImage {
+    animation: none;
+  }
+
+  .arrow,
+  .dot,
+  .orderButton {
+    transition: none;
+  }
+}
