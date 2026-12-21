@@ -101,7 +101,8 @@ const menuCategories = [
     label: "Fries Mania",
     short: "Fries Mania",
     alt: "Loaded fries",
-    image: "/assets/rolls-mania/menu_page/menu-categories/12-fries-mania.png",
+    image:
+      "/assets/rolls-mania/menu_page/menu-categories/12-fries-mania - Copy.png",
   },
   {
     id: "sides",
@@ -816,7 +817,7 @@ export default function Menu() {
           <div className={styles.heroVisual} data-menu-reveal>
             <div className={styles.heroFoodFrame}>
               <Image
-                src="/assets/rolls-mania/menu_page/menu-hero-food.png"
+                src="/assets/rolls-mania/menu_page/menu-hero-food2.png"
                 alt="Rolls Mania signature wraps, loaded fries, dipping sauce and food packaging"
                 width={1400}
                 height={1100}
@@ -825,12 +826,12 @@ export default function Menu() {
                 className={styles.heroFoodImage}
               />
             </div>
-            <span
+            {/* <span
               className={`${styles.doodle} ${styles.doodleOne}`}
               aria-hidden="true"
             >
               ✳
-            </span>
+            </span> */}
             {/* <span
               className={`${styles.doodle} ${styles.doodleTwo}`}
               aria-hidden="true"
@@ -1139,7 +1140,7 @@ export default function Menu() {
             }}
           >
             <Image
-              src="/assets/rolls-mania/menu_page/final-cta-food.png"
+              src="/assets/rolls-mania/menu_page/final-cta-food1.png"
               alt="Delicious Rolls Mania signature wraps"
               width={1300}
               height={1100}

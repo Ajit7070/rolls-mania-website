@@ -358,8 +358,8 @@
   }
 
   .food {
-    top: 105px;
-    width: 490px;
+    top: 186px;
+    width: 340px;
     z-index: 10;
   }
 
@@ -578,10 +578,10 @@
     position: absolute;
 
     /* top: 125px; */
-    top: 174px;
+    top: 236px;
     left: 50%;
 
-    width: min(105vw, 260px);
+    width: min(105vw, 200px);
   }
 
   /* INFO */
@@ -658,7 +658,7 @@
     width: 108vw;
   } */
   .food {
-    top: 185px;
+    top: 208px;
     width: 50vw;
   }
 

@@ -46,7 +46,7 @@ export default function Welcome() {
             y: 25,
             duration: 0.7,
           },
-          "-=0.25"
+          "-=0.25",
         )
         .from(
           ".welcomePanel",
@@ -55,7 +55,7 @@ export default function Welcome() {
             y: 30,
             duration: 0.7,
           },
-          "-=0.35"
+          "-=0.35",
         )
         .from(
           ".welcomeFood",
@@ -66,7 +66,7 @@ export default function Welcome() {
             duration: 0.8,
             ease: "back.out(1.15)",
           },
-          "-=0.45"
+          "-=0.45",
         )
         .from(
           ".welcomeDrink",
@@ -77,7 +77,7 @@ export default function Welcome() {
             duration: 0.6,
             ease: "back.out(1.15)",
           },
-          "-=0.55"
+          "-=0.55",
         )
         .from(
           ".welcomeBox",
@@ -88,7 +88,7 @@ export default function Welcome() {
             duration: 0.7,
             ease: "back.out(1.15)",
           },
-          "-=0.5"
+          "-=0.5",
         )
         .from(
           ".welcomeText",
@@ -97,7 +97,7 @@ export default function Welcome() {
             y: 15,
             duration: 0.5,
           },
-          "-=0.4"
+          "-=0.4",
         )
         .from(
           ".welcomeButton",
@@ -106,7 +106,7 @@ export default function Welcome() {
             y: 12,
             duration: 0.45,
           },
-          "-=0.25"
+          "-=0.25",
         );
 
       /* =========================================
@@ -240,7 +240,7 @@ export default function Welcome() {
 
           <div className={`${styles.foodImage} welcomeFood`}>
             <Image
-              src="/assets/rolls-mania/welcome/welcome-food.png"
+              src="/assets/rolls-mania/welcome/welcome-food2.png"
               alt="Rolls Mania rolls and fries"
               width={600}
               height={600}
@@ -254,7 +254,7 @@ export default function Welcome() {
 
           <div className={`${styles.drinkImage} welcomeDrink`}>
             <Image
-              src="/assets/rolls-mania/welcome/beverage-plain.png"
+              src="/assets/rolls-mania/welcome/beverage-plain1.png"
               alt="Rolls Mania beverage"
               width={180}
               height={180}
@@ -268,7 +268,7 @@ export default function Welcome() {
 
           <div className={`${styles.boxImage} welcomeBox`}>
             <Image
-              src="/assets/rolls-mania/welcome/meal-box.png"
+              src="/assets/rolls-mania/welcome/meal-box1.png"
               alt="Rolls Mania meal box"
               width={250}
               height={250}

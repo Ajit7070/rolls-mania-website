@@ -320,7 +320,7 @@ export default function StoreLocator() {
           {/* RIGHT SIDE — ANIMATED FOOD IMAGE */}
           <div className={styles.heroFoodMotion} aria-hidden="true">
             <img
-              src="/assets/rolls-mania/store_locator/storelocator-hero-food2.png"
+              src="/assets/rolls-mania/store_locator/storelocator-hero-food3.png"
               alt=""
               className={styles.heroFoodImage}
               draggable="false"

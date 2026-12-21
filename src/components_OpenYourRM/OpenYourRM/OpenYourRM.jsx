@@ -251,7 +251,7 @@ export default function OpenYourRM() {
             {/* RIGHT FOOD IMAGE */}
             <div className={styles.opportunityVisual}>
               <img
-                src="/assets/rolls-mania/openyourrm/rolls.png"
+                src="/assets/rolls-mania/openyourrm/rolls1.png"
                 alt="Freshly prepared Rolls Mania rolls"
                 draggable="false"
               />

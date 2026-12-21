@@ -1004,7 +1004,8 @@
 
 .finalCtaImage {
   display: block;
-  width: 110%;
+  /* width: 110%; */
+  width: 80%;
   max-width: none;
   height: auto;
   object-fit: contain;
@@ -2564,13 +2565,21 @@
 .teamBlob {
   position: relative;
   z-index: 1;
+
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  width: 88%;
-  height: 88%;
+
+  /* Equal frame dimensions for all three leaders */
+  width: min(88%, 220px);
+  aspect-ratio: 0.78;
+  height: auto;
+  flex: 0 0 auto;
+
   overflow: hidden;
+
   border-radius: 48% 52% 8% 8% / 35% 35% 8% 8%;
+
   background: #f6e7d4;
 }
 
@@ -2653,6 +2662,9 @@
   .teamVisual {
     height: clamp(210px, 27vw, 270px);
   }
+  .teamBlob {
+    width: min(88%, 200px);
+  }
 
   .teamInfo {
     padding-inline: 6px;
@@ -2691,6 +2703,9 @@
     height: clamp(245px, 72vw, 320px);
     max-width: 340px;
     margin-inline: auto;
+  }
+  .teamBlob {
+    width: min(82%, 220px);
   }
 
   .teamNumber {

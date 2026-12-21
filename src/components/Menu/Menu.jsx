@@ -11,32 +11,32 @@ gsap.registerPlugin(ScrollTrigger);
 const menuItems = [
   {
     title: "Signature Rolls",
-    image: "/assets/rolls-mania/menu/roll.png",
+    image: "/assets/rolls-mania/menu/roll2.png",
     alt: "Rolls Mania Roll",
   },
   {
     title: "Sides & Snacks",
-    image: "/assets/rolls-mania/menu/sides.png",
+    image: "/assets/rolls-mania/menu/sides4.png",
     alt: "Rolls Mania Sides",
   },
   {
     title: "Fries Mania",
-    image: "/assets/rolls-mania/menu/fries-mania.png",
+    image: "/assets/rolls-mania/menu/fries-mania3.png",
     alt: "Rolls Mania Fries Menia",
   },
   {
     title: "Meal Boxes",
-    image: "/assets/rolls-mania/menu/meal-box.png",
+    image: "/assets/rolls-mania/menu/meal-box2.png",
     alt: "Rolls Mania Meal Box",
   },
   {
     title: "Beverages",
-    image: "/assets/rolls-mania/menu/bevs.png",
+    image: "/assets/rolls-mania/menu/bevs3.png",
     alt: "Rolls Mania Beverages",
   },
   {
     title: "Combos",
-    image: "/assets/rolls-mania/menu/combos.png",
+    image: "/assets/rolls-mania/menu/combos4.png",
     alt: "Rolls Mania Combos",
   },
 ];

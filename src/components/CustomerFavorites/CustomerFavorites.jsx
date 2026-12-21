@@ -49,14 +49,14 @@ const favourites = [
     id: 5,
     name: "Meal Box",
     description: "A complete meal packed with delicious goodness.",
-    image: "/assets/rolls-mania/customer-favorites/favourite-05.png",
+    image: "/assets/rolls-mania/customer-favorites/favourite-055.png",
     type: "veg",
   },
   {
     id: 6,
     name: "Rice Bowl",
     description: "A hearty meal to satisfy your hunger.",
-    image: "/assets/rolls-mania/customer-favorites/favourite-06.png",
+    image: "/assets/rolls-mania/customer-favorites/favourite-066.png",
     type: "veg",
   },
 ];

@@ -264,7 +264,7 @@ export default function ContactPage() {
             aria-hidden="true"
           >
             <img
-              src="/assets/rolls-mania/contact/contact-bg-food.png"
+              src="/assets/rolls-mania/contact/contact-bg-food1.png"
               alt=""
               className={styles.heroFoodImage}
               draggable="false"

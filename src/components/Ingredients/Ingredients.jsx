@@ -230,7 +230,7 @@ export default function Ingredients() {
 
           <div className={`${styles.food} ingredientsFood`}>
             <Image
-              src="/assets/rolls-mania/ingredients/steam-rolls.png"
+              src="/assets/rolls-mania/ingredients/steam-rolls1.png"
               alt="Freshly prepared Rolls Mania rolls"
               width={680}
               height={579}

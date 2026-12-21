@@ -38,8 +38,8 @@
   overflow: hidden;
   padding: 55px 0 75px;
 
-  background-color: #35bdb5;
-  background-image: url("/assets/rolls-mania/menu_page/menu-hero-bg.png");
+  /* background-color: #35bdb5; */
+  background-image: url("/assets/rolls-mania/menu_page/menu-hero-bg1.png");
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -186,7 +186,7 @@
 .heroFoodFrame {
   position: relative;
   width: min(100%, 610px);
-  transform: rotate(-4deg);
+  /* transform: rotate(-4deg); */
 }
 
 .foodPlaceholder {
