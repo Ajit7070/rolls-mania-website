@@ -1729,7 +1729,7 @@ a.infoDetail:hover {
   position: absolute;
   z-index: 1;
   right: -2%;
-  bottom: -3%;
+  bottom: -1%;
   display: block;
   width: 104%;
   max-width: none;
@@ -1775,8 +1775,10 @@ a.infoDetail:hover {
   }
 
   .foodPromoImage {
-    width: 112%;
-    height: 73%;
+    width: 100%;
+    height: 84%;
+    right: 0;
+    bottom: 0%;
   }
 
   .foodPromoText {
@@ -1848,7 +1850,7 @@ a.infoDetail:hover {
 
   .foodPromoImage {
     right: 0;
-    bottom: -4%;
+    bottom: 0%;
     width: min(100%, 410px);
     height: 78%;
   }
@@ -1881,7 +1883,7 @@ a.infoDetail:hover {
   }
 
   .foodPromoImage {
-    height: 76%;
+    height: 84%;
   }
 }
 

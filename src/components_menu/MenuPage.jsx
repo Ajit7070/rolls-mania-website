@@ -102,8 +102,7 @@ const menuCategories = [
     label: "Fries Mania",
     short: "Fries Mania",
     alt: "Loaded fries",
-    image:
-      "/assets/rolls-mania/menu_page/menu-categories/12-fries-mania - Copy.png",
+    image: "/assets/rolls-mania/menu_page/menu-categories/12-fries-mania1.png",
   },
   {
     id: "sides",
@@ -626,7 +625,7 @@ const menuItemImages = {
   // 12. FRIES MANIA
   // =========================================
   "French Fries":
-    "/assets/rolls-mania/menu_page/category-menus/fries-mania/12-fries-mania - Copy.png",
+    "/assets/rolls-mania/menu_page/category-menus/fries-mania/12-fries-mania1.png",
 
   "Peri Peri Fries":
     "/assets/rolls-mania/menu_page/category-menus/fries-mania/fries.png",

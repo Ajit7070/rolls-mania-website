@@ -99,7 +99,7 @@ export default function Footer() {
       {/* BACKGROUND */}
       <div className={styles.background} aria-hidden="true">
         <Image
-          src="/assets/rolls-mania/footer/footer-bg9.png"
+          src="/assets/rolls-mania/footer/footer-bg11.png"
           alt=""
           fill
           sizes="100vw"
@@ -176,21 +176,9 @@ export default function Footer() {
 
           {/* BOTTOM LINKS */}
           <div className={`${styles.bottomLinks} footerBottom`}>
-            <a
-              href="/assets/rolls-mania/store_locator/documents/Term-and-condition.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Terms and Conditions
-            </a>
+            <Link href="/Terms">Terms and Conditions</Link>
 
-            <a
-              href="/assets/rolls-mania/store_locator/documents/Privacy-Policy.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Privacy Policy
-            </a>
+            <Link href="/PrivacyPolicy">Privacy Policy</Link>
           </div>
 
           {/* COPYRIGHT */}
