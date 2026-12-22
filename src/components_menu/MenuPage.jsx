@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
@@ -625,7 +626,7 @@ const menuItemImages = {
   // 12. FRIES MANIA
   // =========================================
   "French Fries":
-    "/assets/rolls-mania/menu_page/category-menus/fries-mania/no background.png",
+    "/assets/rolls-mania/menu_page/category-menus/fries-mania/12-fries-mania - Copy.png",
 
   "Peri Peri Fries":
     "/assets/rolls-mania/menu_page/category-menus/fries-mania/fries.png",
@@ -676,6 +677,7 @@ function MenuItem({ item, index }) {
 export default function Menu() {
   const menuRef = useRef(null);
   const [activeCategory, setActiveCategory] = useState(null);
+  const [selectedMenuItem, setSelectedMenuItem] = useState(null);
 
   useLayoutEffect(() => {
     const root = menuRef.current;
@@ -762,7 +764,22 @@ export default function Menu() {
     }
   };
 
+  const openMenuItemPopup = (item) => {
+    const [name, availableWithEgg] = item;
+
+    setSelectedMenuItem({
+      name,
+      availableWithEgg,
+      imageSrc: menuItemImages[name],
+    });
+  };
+
+  const closeMenuItemPopup = () => {
+    setSelectedMenuItem(null);
+  };
+
   const closeCategoryPopup = () => {
+    setSelectedMenuItem(null);
     setActiveCategory(null);
   };
 
@@ -948,6 +965,16 @@ export default function Menu() {
                   <div
                     className={styles.menuModalItem}
                     key={`${activeCategory.id}-${item[0]}`}
+                    onClick={() => openMenuItemPopup(item)}
+                    role="button"
+                    tabIndex={0}
+                    aria-label={`View ${item[0]}`}
+                    onKeyDown={(event) => {
+                      if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        openMenuItemPopup(item);
+                      }
+                    }}
                   >
                     <MenuItem item={item} index={index} />
                   </div>
@@ -957,6 +984,54 @@ export default function Menu() {
           </div>
         </div>
       )}
+
+      {/* INDIVIDUAL MENU ITEM POPUP */}
+      {selectedMenuItem &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div
+            className={styles.itemDetailOverlay}
+            onClick={closeMenuItemPopup}
+          >
+            <div
+              className={styles.itemDetailModal}
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="item-detail-title"
+              onClick={(event) => event.stopPropagation()}
+            >
+              <button
+                type="button"
+                className={styles.itemDetailClose}
+                onClick={closeMenuItemPopup}
+                aria-label="Close item preview"
+              >
+                <FiX />
+              </button>
+
+              <div className={styles.itemDetailImage}>
+                {selectedMenuItem.imageSrc ? (
+                  <Image
+                    src={selectedMenuItem.imageSrc}
+                    alt={selectedMenuItem.name}
+                    width={1000}
+                    height={1000}
+                    unoptimized
+                  />
+                ) : (
+                  <FoodPlaceholder name={selectedMenuItem.name} />
+                )}
+              </div>
+
+              <div className={styles.itemDetailContent}>
+                <h2 id="item-detail-title">{selectedMenuItem.name}</h2>
+
+                {selectedMenuItem.availableWithEgg && <p>Available with egg</p>}
+              </div>
+            </div>
+          </div>,
+          document.body,
+        )}
 
       {/* MENU SECTIONS */}
       {/* <div className={styles.menuSections}>
