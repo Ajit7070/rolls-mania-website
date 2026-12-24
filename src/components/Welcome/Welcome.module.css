@@ -441,17 +441,15 @@
   }
 
   .drinkImage {
-    top: 225px;
+    top: 205px;
 
-    width: 130px;
+    width: 150px;
   }
 
   .boxImage {
     right: -3px;
-
-    top: 190px;
-
-    width: 200px;
+    top: 180px;
+    width: 220px;
   }
 }
 
@@ -519,9 +517,9 @@
 
   .boxImage {
     /* width: 140px; */
-    width: 170px;
+    width: 200px;
     right: -3px;
-    top: 170px;
+    top: 150px;
     /* top: 239px; */
   }
 }
@@ -605,10 +603,10 @@
 
   .boxImage {
     /* width: 120px; */
-    width: 160px;
+    width: 186px;
     /* right: -3px; */
     right: 10px;
-    top: 165px;
+    top: 160px;
     /* top: 234px; */
   }
 }

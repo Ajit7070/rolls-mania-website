@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FiShield, FiArrowRight, FiArrowDown, FiInfo } from "react-icons/fi";
 import Image from "next/image";
-import styles from "@/components_privacy-policy/PrivacyPolicy.module.css";
+import styles from "./Terms.module.css";
 
 const termsSections = [
   {
@@ -11,7 +11,7 @@ const termsSections = [
     title: "Acceptance of Terms and Use",
     eyebrow: "01 — ACCEPTANCE OF TERMS",
     paragraphs: [
-      "We operate and host the Website located at: www.rollsmania.com, on servers that are located in India on behalf of GOLDENOAK FOOD AND BEVERAGES PVT. LTD., also the owner and franchisor of the Rolls Mania ® Brand.",
+      "We operate and host the Website located at: www.rollsmania.com, on servers that are located in the India on behalf of GOLDENOAK FOOD AND BEVERAGES PVT. LTD., also the owner and franchisor of the Rolls Mania ® Brand. ",
       "BY ACCESSING, BROWSING, AND/OR USING THE PAGES OR SERVICES POSTED ON THE WEBSITE, YOU AGREE TO THESE TERMS. YOU CONSENT TO RECEIVE REQUIRED NOTICES (IF ANY). YOU REPRESENT THAT YOU ARE AT LEAST EIGHTEEN (18) YEARS OF AGE OR THE AGE OF MAJORITY IN YOUR COUNTRY. IF YOU DO NOT WISH TO BE BOUND BY THESE TERMS OF USE, PLEASE DO NOT ACCESS, BROWSE, OR USE THE WEBSITE.",
       'GOLDENOAK FOOD AND BEVERAGES PVT. LTD., hereinafter accredited by brand name ROLLS MANIA ®, makes no representations about the suitability, completeness, timelines, reliability, or accuracy of the information, products and services described or contained on this site for any purpose. All information, products and services are provided "as is" without warranty of any kind, including all implied warranties and conditions of merchantability, fitness for a particular purpose, title and non-infringement.',
       "The Website may include a ROLLS MANIA ® restaurant locator; menu and nutrition information; catering information; contact information; About Us information, including history, news, social responsibility and FAQs; career information; and ROLLS MANIA ® franchise information.",
@@ -36,8 +36,8 @@ const termsSections = [
     title: "Account & Registration Obligations",
     eyebrow: "03 — ACCOUNT REGISTRATION",
     paragraphs: [
-      "All users have to register and log in for placing orders on the Site. You have to keep your account and registration details current and correct for communications related to your purchases from the site.",
-      "While applying for a Franchise Enquiry on the Site, you have to keep your account and registration details current and correct.",
+      "All have to register and login for placing orders on the Site. You have to keep your account and registration details current and correct for communications related to your purchases from the site.",
+      "While applying for a Franchise Enquiry on the Site you have to keep your account and registration details current and correct.",
     ],
   },
   {
@@ -247,7 +247,7 @@ export default function TermsAndConditions() {
           <div className={styles.heroVisual}>
             <div className={styles.heroFoodFrame}>
               <Image
-                src="/assets/rolls-mania/privacypolicy/privacybgfood.png"
+                src="/assets/rolls-mania/terms/termsfood.webp"
                 alt="Rolls Mania signature rolls, beverages and food packaging"
                 width={1400}
                 height={1100}

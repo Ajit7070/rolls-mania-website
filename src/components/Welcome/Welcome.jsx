@@ -240,7 +240,7 @@ export default function Welcome() {
 
           <div className={`${styles.foodImage} welcomeFood`}>
             <Image
-              src="/assets/rolls-mania/welcome/welcome-food2.png"
+              src="/assets/rolls-mania/welcome/welcome-food1.webp"
               alt="Rolls Mania rolls and fries"
               width={600}
               height={600}
@@ -254,7 +254,7 @@ export default function Welcome() {
 
           <div className={`${styles.drinkImage} welcomeDrink`}>
             <Image
-              src="/assets/rolls-mania/welcome/beverage-plain1.png"
+              src="/assets/rolls-mania/welcome/welcome-food2.webp"
               alt="Rolls Mania beverage"
               width={180}
               height={180}
@@ -268,7 +268,7 @@ export default function Welcome() {
 
           <div className={`${styles.boxImage} welcomeBox`}>
             <Image
-              src="/assets/rolls-mania/welcome/meal-box1.png"
+              src="/assets/rolls-mania/welcome/welcome-food3.webp"
               alt="Rolls Mania meal box"
               width={250}
               height={250}

@@ -320,7 +320,7 @@ export default function StoreLocator() {
           {/* RIGHT SIDE — ANIMATED FOOD IMAGE */}
           <div className={styles.heroFoodMotion} aria-hidden="true">
             <img
-              src="/assets/rolls-mania/store_locator/storelocator-hero-food3.png"
+              src="/assets/rolls-mania/store_locator/storelocator-hero-food3.webp"
               alt=""
               className={styles.heroFoodImage}
               draggable="false"
@@ -600,13 +600,13 @@ export default function StoreLocator() {
                             typeof window !== "undefined" &&
                             window.google
                               ? {
-                                  url: "/assets/rolls-mania/store_locator/rolls-mania-map-pin.png",
+                                  url: "/assets/rolls-mania/store_locator/rolls-mania-map-pin.webp",
 
                                   scaledSize: new window.google.maps.Size(
                                     20,
-                                    25,
+                                    16,
                                   ),
-                                  anchor: new window.google.maps.Point(10, 25),
+                                  anchor: new window.google.maps.Point(10, 21),
                                 }
                               : undefined
                           }

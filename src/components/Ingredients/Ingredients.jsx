@@ -184,7 +184,7 @@ export default function Ingredients() {
 
       <div className={styles.background} aria-hidden="true">
         <Image
-          src="/assets/rolls-mania/ingredients/ingredients-background7.png"
+          src="/assets/rolls-mania/ingredients/ingredients-background7.webp"
           alt=""
           fill
           priority
@@ -200,7 +200,7 @@ export default function Ingredients() {
 
           <div className={`${styles.brandIcon} ingredientsIcon`}>
             <Image
-              src="/assets/rolls-mania/ingredients/rollsmania-icon.png"
+              src="/assets/rolls-mania/ingredients/rollsmania-icon.webp"
               alt="Rolls Mania"
               width={170}
               height={100}
@@ -230,7 +230,7 @@ export default function Ingredients() {
 
           <div className={`${styles.food} ingredientsFood`}>
             <Image
-              src="/assets/rolls-mania/ingredients/steam-rolls1.png"
+              src="/assets/rolls-mania/ingredients/steam-rolls1.webp"
               alt="Freshly prepared Rolls Mania rolls"
               width={680}
               height={579}

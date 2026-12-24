@@ -765,7 +765,7 @@
       rgba(0, 0, 0, 0.48) 55%,
       rgba(0, 0, 0, 0.55) 100%
     ),
-    url("/assets/rolls-mania/aboutus/journey-food-bg.png");
+    url("/assets/rolls-mania/aboutus/journey-food-bg.webp");
 
   background-repeat: no-repeat;
   background-position: center 42%;
@@ -930,7 +930,7 @@
 
   /* Torn-paper background */
   /* background-color: #986868; */
-  background-image: url("/assets/rolls-mania/aboutus/journey-bg2.png");
+  background-image: url("/assets/rolls-mania/aboutus/journey-bg2.webp");
   background-repeat: no-repeat;
   background-position: center center;
   /* background-size: 100% 100%; */
@@ -1765,7 +1765,7 @@
    ========================================= */
 
 .aboutPage .hero {
-  background-image: url("/assets/rolls-mania/aboutus/about-us-hero-bg2.png");
+  background-image: url("/assets/rolls-mania/aboutus/about-us-hero-bg.webp");
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;

@@ -1,0 +1,822 @@
+.careersPage {
+  width: 100%;
+  overflow: clip;
+  background: var(--rm-white);
+  color: var(--rm-dark);
+}
+
+.careersPage main {
+  width: 100%;
+}
+
+/* HERO */
+
+.careersHero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: clamp(480px, 46vw, 720px);
+  margin-top: -80px;
+  background-image: url("/assets/rolls-mania/careers/careerbg.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 2;
+  width: calc(100% - 80px);
+  max-width: var(--rm-container);
+  margin-inline: auto;
+  padding: 90px 0 60px;
+}
+
+.heroContent {
+  width: 60%;
+  max-width: 760px;
+}
+
+.heroEyebrow {
+  margin: 0 0 16px;
+  color: #9b7471;
+  font-family: Lato-Heavy, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  margin: 0;
+  color: #fff;
+  font-family: var(--rm-font-display);
+  font-size: clamp(48px, 5vw, 76px);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.heroTitle span {
+  display: block;
+  color: var(--rm-green-dark);
+}
+
+.heroDescription {
+  max-width: 470px;
+  margin: 25px 0 28px;
+  color: #fff;
+  font-family: var(--font-roboto), sans-serif;
+  font-size: clamp(15px, 1.2vw, 19px);
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 42px;
+  padding: 10px 17px;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--rm-dark);
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.breadcrumb a {
+  transition: color var(--rm-transition-fast);
+}
+
+.breadcrumb a:hover {
+  color: var(--rm-dark-rose);
+}
+
+.breadcrumb svg {
+  width: 14px;
+  height: 14px;
+}
+
+.breadcrumb span {
+  color: var(--rm-dark-rose);
+}
+
+/* HERO VISUAL */
+
+.heroVisual {
+  position: absolute;
+  z-index: 1;
+  right: max(2%, calc((100% - var(--rm-container)) / 2 - 10px));
+  bottom: 4%;
+  width: clamp(380px, 42vw, 680px);
+  pointer-events: none;
+}
+
+.heroVisual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+}
+
+/* APPLICATION SECTION */
+
+.applicationSection {
+  position: relative;
+  z-index: 3;
+  padding: 30px 20px 76px;
+  background: var(--rm-white);
+}
+
+.applicationContainer {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.applicationLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.75fr);
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+}
+
+/* LEFT FORM */
+
+.formCard {
+  min-width: 0;
+  padding: clamp(24px, 3vw, 42px);
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.sectionEyebrow {
+  margin: 0 0 9px;
+  color: var(--rm-green-dark);
+  /* font-family: var(--rm-font-heading); */
+  font-family: Lato-Heavy, sans-serif;
+  font-size: clamp(14px, 1.4vw, 19px);
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+.formTitle {
+  margin: 0 0 15px;
+  color: var(--rm-black);
+  /* font-family: var(--rm-font-display); */
+  font-family: PassionOne-Bold, sans-serif;
+  font-size: clamp(30px, 3vw, 43px);
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.formDescription {
+  max-width: 570px;
+  margin: 0 0 25px;
+  color: var(--rm-muted);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.formFields {
+  display: grid;
+  gap: 22px;
+}
+.field {
+  min-width: 0;
+}
+
+.field label:not(.uploadBox) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--rm-dark);
+  font-family: var(--rm-font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.field label:not(.uploadBox)::before {
+  content: "";
+  display: inline-block;
+  flex: 0 0 23px;
+  width: 23px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--rm-green-dark);
+}
+
+.field input:not([type="file"]),
+.field textarea,
+.verificationRow input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 1px solid #dedede;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: var(--rm-dark);
+  /* font-family: var(--font-roboto), sans-serif; */
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  box-shadow: none;
+  transition: border-color 0.25s ease;
+}
+
+.field input:not([type="file"]) {
+  height: 44px;
+  padding: 10px 0;
+}
+
+.field textarea {
+  min-height: 75px;
+  padding: 10px 0px 0px;
+  resize: vertical;
+}
+#career-reason {
+  min-height: 90px;
+}
+
+.field input:focus,
+.field textarea:focus,
+.verificationRow input:focus {
+  outline: none;
+  border-bottom-color: var(--rm-green-dark);
+  box-shadow: none;
+}
+
+.field input::placeholder,
+.field textarea::placeholder,
+.verificationRow input::placeholder {
+  color: #858585;
+  opacity: 1;
+}
+
+.field small {
+  display: block;
+  margin-top: 5px;
+  color: var(--rm-muted);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* RESUME UPLOAD */
+
+.fileInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.uploadBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 55px;
+  padding: 12px 14px;
+  border: 1px dashed #b5cfc9;
+  border-radius: 5px;
+  background: #f8fbfa;
+  color: var(--rm-green-dark);
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.uploadBox:hover {
+  border-color: var(--rm-green-dark);
+  background: #eef7f4;
+}
+
+.uploadBox svg {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+.uploadBox span {
+  overflow: hidden;
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.uploadBox small {
+  margin-left: auto;
+  color: var(--rm-muted);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.fileInput:focus-visible + .uploadBox {
+  outline: 2px solid var(--rm-green-dark);
+  outline-offset: 3px;
+}
+
+/* VERIFICATION */
+
+.verificationRow {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.verificationCode {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 4px;
+  background: #1557b0;
+  color: #fff;
+  font-family: var(--rm-font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  user-select: none;
+}
+
+.verificationRow input {
+  height: 44px;
+  padding: 0 12px;
+}
+
+.verificationHelp {
+  margin: 9px 0 17px;
+  color: var(--rm-muted);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.formStatus {
+  margin: 0 0 15px;
+  padding: 12px 14px;
+  border-radius: 5px;
+  background: #f6f1ee;
+  color: var(--rm-dark-rose);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* SUBMIT BUTTON */
+
+.submitButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 18px;
+  border: 1px solid var(--rm-dark-rose);
+  border-radius: 5px;
+  background: var(--rm-dark-rose);
+  color: #fff;
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background var(--rm-transition),
+    color var(--rm-transition),
+    border-color var(--rm-transition),
+    transform var(--rm-transition);
+}
+
+.submitButton svg {
+  width: 17px;
+  height: 17px;
+  transition: transform var(--rm-transition-fast);
+}
+
+.submitButton:hover {
+  border-color: #986868;
+  background: #986868;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.submitButton:hover svg {
+  transform: translateX(4px);
+}
+
+/* RIGHT FOOD PROMO CARD */
+
+.foodPromoCard {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: start;
+  width: 100%;
+  height: 600px;
+  min-height: 0;
+  overflow: hidden;
+  padding: 42px 18px 0;
+  border: 1px solid rgba(151, 83, 76, 0.04);
+  border-radius: 17px;
+  background: linear-gradient(160deg, #fff3ed 0%, #ffebe2 58%, #fce2d7 100%);
+  box-shadow: 0 12px 42px rgba(32, 32, 32, 0.045);
+  text-align: center;
+  will-change: transform, opacity;
+}
+
+.foodPromoText {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  color: #781d20;
+  font-family: var(--rm-font-display);
+  font-size: clamp(25px, 2.4vw, 36px);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.15;
+  transform: rotate(-5deg);
+}
+
+.foodPromoText span:last-child {
+  font-size: clamp(21px, 2vw, 31px);
+}
+
+.foodPromoImage {
+  position: absolute;
+  z-index: 1;
+  right: -12%;
+  bottom: 6%;
+  display: block;
+  width: 124%;
+  max-width: none;
+  height: 77%;
+  object-fit: contain;
+  object-position: center bottom;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+  filter: drop-shadow(0 12px 15px rgba(80, 43, 26, 0.09));
+  will-change: transform, opacity;
+}
+
+.foodPromoColumn {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.foodBottomImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 70px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .applicationContainer {
+    max-width: 850px;
+  }
+
+  .applicationLayout {
+    grid-template-columns: minmax(0, 1.1fr) minmax(245px, 0.8fr);
+    gap: 18px;
+  }
+
+  .formCard {
+    padding: 28px 22px;
+  }
+
+  .foodPromoCard {
+    height: 520px;
+    min-height: 0;
+    padding-top: 34px;
+  }
+
+  .foodPromoImage {
+    width: 130%;
+    height: 84%;
+    right: -44px;
+    bottom: 4px;
+  }
+  .foodBottomImage {
+    margin-top: 70px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .applicationSection {
+    padding: 22px 16px 48px;
+  }
+
+  .applicationContainer {
+    max-width: 540px;
+  }
+
+  .applicationLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .formCard {
+    padding: 27px 20px;
+    border-radius: 14px;
+  }
+
+  .formTitle {
+    font-size: clamp(28px, 7vw, 37px);
+  }
+
+  .formFields {
+    gap: 18px;
+  }
+
+  .field label:not(.uploadBox) {
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .verificationRow {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .verificationRow input {
+    padding-inline: 9px;
+    font-size: 12px;
+  }
+
+  .foodPromoCard {
+    min-height: 480px;
+    padding: 35px 14px 0;
+    border-radius: 14px;
+  }
+
+  .foodPromoText {
+    font-size: clamp(27px, 7vw, 36px);
+  }
+
+  .foodPromoText span:last-child {
+    font-size: clamp(23px, 6vw, 31px);
+  }
+
+  .foodPromoImage {
+    width: min(120%, 460px);
+    height: 78%;
+    bottom: 10px;
+    right: -30px;
+  }
+
+  .foodBottomImage {
+    margin-top: 50px;
+  }
+
+  .uploadBox {
+    flex-wrap: wrap;
+  }
+
+  .uploadBox small {
+    width: 100%;
+    margin-left: 32px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .applicationSection {
+    padding-inline: 12px;
+  }
+
+  .formCard {
+    padding: 24px 15px;
+  }
+
+  .formTitle {
+    font-size: 27px;
+  }
+
+  .foodPromoCard {
+    min-height: 430px;
+    padding-top: 30px;
+  }
+
+  .foodPromoImage {
+    width: 126%;
+    height: 84%;
+    right: -44px;
+    bottom: 4px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .careersHero {
+    margin-top: 0;
+    min-height: 440px;
+    background-position: 55% center;
+  }
+
+  .heroInner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 12px;
+    width: calc(100% - 50px);
+    padding: 45px 0 40px;
+  }
+
+  .heroContent {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .heroTitle {
+    font-size: clamp(40px, 5.5vw, 48px);
+  }
+
+  .heroVisual {
+    right: 2%;
+    bottom: 26%;
+    width: 44%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .careersHero {
+    margin-top: 0;
+    min-height: 590px;
+    align-items: flex-start;
+    background-position: 40% center;
+    background-size: auto 100%;
+  }
+
+  .heroInner {
+    display: block;
+    width: calc(100% - 38px);
+    padding-top: 70px;
+    padding-bottom: 220px;
+  }
+
+  .heroContent {
+    width: 100%;
+    max-width: 430px;
+  }
+
+  .heroEyebrow {
+    margin-bottom: 15px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+
+  .heroTitle {
+    max-width: 410px;
+    font-size: clamp(53px, 12vw, 78px);
+    line-height: 0.9;
+  }
+
+  .heroDescription {
+    max-width: 360px;
+    margin-top: 22px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .heroVisual {
+    right: 50%;
+    bottom: 30px;
+    width: min(85%, 350px);
+    transform: translateX(50%);
+    opacity: 0.96;
+  }
+  .formHeading {
+    margin-bottom: 25px;
+  }
+
+  .uploadBox small {
+    width: 100%;
+    margin-left: 34px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .careersHero {
+    min-height: 612px;
+    background-position: 64% center;
+  }
+
+  .heroInner {
+    width: calc(100% - 32px);
+    padding-top: 62px;
+  }
+
+  .heroTitle {
+    font-size: clamp(42px, 11vw, 56px);
+    line-height: 0.9;
+  }
+
+  .heroDescription {
+    max-width: 290px;
+    font-size: 13px;
+  }
+
+  .sectionEyebrow {
+    font-size: 13px;
+  }
+
+  .verificationRow {
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .verificationRow input {
+    padding-inline: 10px;
+    font-size: 12px;
+  }
+
+  .verificationCode {
+    font-size: 13px;
+  }
+
+  .uploadBox span {
+    font-size: 12px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .careersPage *,
+  .careersPage *::before,
+  .careersPage *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .heroInner {
+    padding-top: 140px;
+  }
+}

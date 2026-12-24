@@ -47,7 +47,7 @@
   min-height: 540px;
   overflow: hidden;
 
-  background-image: url("/assets/rolls-mania/openyourrm/openyourrm-hero-bg.png");
+  background-image: url("/assets/rolls-mania/openyourrm/openyourrm-hero-bg.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -110,14 +110,14 @@
 .heroTitle span {
   display: block;
   margin-top: 9px;
-  color: #315d58;
+  color: var(--rm-green-dark);
 }
 
 /* Description */
 .heroDescription {
   max-width: 520px;
   margin: 22px 0 28px;
-  color: #244440;
+  color: #fff;
   font-family: var(--font-roboto), sans-serif;
   font-size: 1rem;
   line-height: 1.8;
@@ -871,7 +871,7 @@
   perspective: 900px;
 }
 
-/* Transparent PNG with interactive movement */
+/* Transparent webp with interactive movement */
 .detailsFoodImage {
   display: block;
   width: 100%;

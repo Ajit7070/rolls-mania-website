@@ -87,10 +87,10 @@ export default function Footer() {
     { label: "About Us", href: "/AboutUs" },
     { label: "Menu", href: "/MenuPage" },
     { label: "Open Your RM", href: "/OpenYourRM" },
-    { label: "Blogs", href: "#Blogs" },
+    // { label: "Blogs", href: "#Blogs" },
     { label: "FAQ", href: "/Faq" },
     { label: "Contact", href: "/contact" },
-    { label: "Careers", href: "#Careers" },
+    { label: "Careers", href: "/Careers" },
     { label: "Testimonials", href: "#Testimonials" },
   ];
 
@@ -99,7 +99,7 @@ export default function Footer() {
       {/* BACKGROUND */}
       <div className={styles.background} aria-hidden="true">
         <Image
-          src="/assets/rolls-mania/footer/footer-bg11.png"
+          src="/assets/rolls-mania/footer/footer-bg11.webp"
           alt=""
           fill
           sizes="100vw"
@@ -129,7 +129,7 @@ export default function Footer() {
               }}
             >
               <Image
-                src="/assets/rolls-mania/footer/rollsmania-footer-logo.png"
+                src="/assets/rolls-mania/footer/rollsmania-footer-logo.webp"
                 alt="Rolls Mania"
                 width={310}
                 height={203}

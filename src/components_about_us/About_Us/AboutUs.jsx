@@ -18,21 +18,21 @@ const values = [
     title: "QUALITY",
     description:
       "From preparation to presentation, we focus on delivering a food experience we can be proud of.",
-    icon: "quality.png",
+    icon: "quality.webp",
     color: "red",
   },
   {
     title: "QUANTITY",
     description:
       "Generous fillings and satisfying portions, because a good meal should leave you feeling fulfilled.",
-    icon: "quantity.png",
+    icon: "quantity.webp",
     color: "orange",
   },
   {
     title: "QUICK SERVICE",
     description:
       "Made for everyday life, with a focus on convenience and efficient service.",
-    icon: "quick-service.png",
+    icon: "quick-service.webp",
     color: "green",
   },
 ];
@@ -86,7 +86,7 @@ const team = [
     role: "Director",
     quote:
       "Dream it. Chase it. One day, Success will be history and you will be building empire based on that one dream",
-    image: "team4.jpeg",
+    image: "team4.webp",
     number: "01",
   },
   {
@@ -94,7 +94,7 @@ const team = [
     role: "Director",
     quote:
       "Sky is not limit;your belief system is. So belive in yorself - dream big to grow big!",
-    image: "team5.jpeg",
+    image: "team5.webp",
     number: "02",
   },
   {
@@ -102,7 +102,7 @@ const team = [
     role: "Director",
     quote:
       "In the graph called Life success is achieved with the highs and lows",
-    image: "team6.png",
+    image: "team6.webp",
     number: "03",
   },
 ];
@@ -113,7 +113,7 @@ const brandValues = [
     title: "Customer First",
     description: "Every decision begins with the people we serve.",
     keyword: "PEOPLE COME FIRST",
-    image: "customerfirst.png",
+    image: "customerfirst.webp",
     accent: "pink",
   },
   {
@@ -121,7 +121,7 @@ const brandValues = [
     title: "Consistency",
     description: "A familiar experience, wherever you find us.",
     keyword: "GOODNESS EVERY TIME",
-    image: "consistency.png",
+    image: "consistency.webp",
     accent: "teal",
   },
   {
@@ -129,7 +129,7 @@ const brandValues = [
     title: "Innovation",
     description: "Always exploring what's next in food and business.",
     keyword: "ALWAYS EVOLVING",
-    image: "innovation.png",
+    image: "innovation.webp",
     accent: "yellow",
   },
   {
@@ -138,7 +138,7 @@ const brandValues = [
     description:
       "Building trust through responsible practices and honest relationships.",
     keyword: "BUILT ON TRUST",
-    image: "integrity.png",
+    image: "integrity.webp",
     accent: "brown",
   },
   {
@@ -147,7 +147,7 @@ const brandValues = [
     description:
       "Creating opportunities for our teams, franchise partners and communities.",
     keyword: "GROWING TOGETHER",
-    image: "growthtogether.png",
+    image: "growthtogether.webp",
     accent: "green",
   },
 ];
@@ -413,22 +413,13 @@ export default function AboutUs() {
 
           <div className={`${styles.heroVisual} aboutHeroFood`}>
             <Image
-              src={`${ASSETS}/about-us-hero-food3.png`}
+              src={`${ASSETS}/about-us-hero-food3.webp`}
               alt="Rolls Mania rolls, fries and signature food packaging"
               width={1450}
               height={1050}
               priority
               sizes="(max-width: 767px) 95vw, (max-width: 1199px) 52vw, 650px"
               className={styles.heroImage}
-            />
-
-            <Image
-              src={`${ASSETS}/drawing2.png`}
-              alt=""
-              aria-hidden="true"
-              width={300}
-              height={300}
-              className={styles.heroDoodle}
             />
 
             {/* <span className={styles.heroHandwritten} aria-hidden="true">
@@ -456,7 +447,7 @@ export default function AboutUs() {
         <div className={`rm-container ${styles.storyGrid}`}>
           <div className={styles.storyVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/who-we-are-food6.png`}
+              src={`${ASSETS}/who-we-are-food6.webp`}
               alt="A customer enjoying a Rolls Mania roll"
               width={1450}
               height={1050}
@@ -465,7 +456,7 @@ export default function AboutUs() {
             />
 
             {/* <Image
-              src={`${ASSETS}/drawing.png`}
+              src={`${ASSETS}/drawing.webp`}
               alt=""
               aria-hidden="true"
               width={300}
@@ -527,7 +518,7 @@ export default function AboutUs() {
         <div className={`rm-container ${styles.philosophyGrid}`}>
           <div className={styles.philosophyVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/philosophy-food2.png`}
+              src={`${ASSETS}/philosophy-food2.webp`}
               alt="A freshly prepared roll held in hand against a red brush circle"
               width={1200}
               height={1200}
@@ -604,7 +595,7 @@ export default function AboutUs() {
 
           <div className={styles.foodBannerVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/video-food2.png`}
+              src={`${ASSETS}/video-food2.webp`}
               alt="Rolls Mania rolls, fries, snacks and drinks"
               width={1835}
               height={900}
@@ -627,7 +618,7 @@ export default function AboutUs() {
         <div className={`rm-container ${styles.visionGrid}`}>
           <div className={styles.visionVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/ourvision-food1.png`}
+              src={`${ASSETS}/ourvision-food1.webp`}
               alt="Rolls Mania signature rolls and snacks"
               width={1450}
               height={1050}
@@ -900,7 +891,7 @@ export default function AboutUs() {
 
           <div className={styles.finalCtaVisual} data-about-reveal>
             <Image
-              src={`${ASSETS}/about-us-hero-food2.png`}
+              src={`${ASSETS}/about-us-hero-food2.webp`}
               alt="Enjoy the Rolls Mania food collection"
               width={1450}
               height={1050}

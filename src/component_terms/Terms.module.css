@@ -1,0 +1,948 @@
+/* =========================================
+   ROLLS MANIA — PRIVACY POLICY
+========================================= */
+
+.privacyPage {
+  width: 100%;
+  overflow: clip;
+  background: var(--rm-white);
+  color: var(--rm-dark);
+}
+
+/* =========================================
+   PRIVACY HERO — MATCH MENU PAGE
+========================================= */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 520px;
+  padding: 35px 0 45px;
+  overflow: hidden;
+
+  background-image: url("/assets/rolls-mania/terms/termsbg.webp");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 70px);
+  width: 100%;
+  padding-inline: 32px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.heroContent {
+  position: relative;
+  z-index: 3;
+  max-width: none;
+}
+
+.heroEyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+
+  color: #986868;
+  font-family: var(--rm-font-heading);
+  font-size: 0.78rem;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  display: flex;
+  flex-direction: column;
+
+  margin: 17px 0 20px;
+
+  color: var(--rm-white);
+  font-family: var(--rm-font-display);
+  font-size: clamp(3.2rem, 5.2vw, 5.2rem);
+  font-weight: 700;
+  line-height: 0.82;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.heroTitle > span {
+  display: block;
+  white-space: nowrap;
+}
+
+.heroTitle .heroAccent {
+  margin-top: 8px;
+  color: #315d58;
+}
+
+.heroDescription {
+  max-width: 490px;
+  margin: 0;
+
+  color: #173f3b;
+  font-family: var(--rm-font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* =========================================
+   HERO BUTTON
+========================================= */
+
+.heroButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 43px;
+  margin-top: 23px;
+  padding: 0 23px;
+
+  border: 0;
+  border-radius: var(--rm-radius-sm);
+
+  background: #986868;
+  color: var(--rm-white);
+
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.heroButton svg {
+  width: 15px;
+  height: 15px;
+}
+
+.heroButton:hover {
+  background: #814f4f;
+  color: var(--rm-white);
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   HERO FOOD IMAGE
+========================================= */
+
+.heroVisual {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  min-height: 420px;
+}
+
+.heroFoodFrame {
+  position: relative;
+  width: min(100%, 610px);
+  margin-inline: auto;
+  animation: privacyFoodFloat 6s ease-in-out infinite;
+}
+
+.heroFoodImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+
+  filter: drop-shadow(0 16px 18px rgba(0, 45, 42, 0.12));
+}
+
+/* =========================================
+   HERO ANIMATION
+========================================= */
+
+@keyframes privacyFoodFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* =========================================
+   POLICY SECTION
+========================================= */
+
+.policySection {
+  padding: 95px 0 110px;
+  background: var(--rm-white);
+}
+
+.policyHeading {
+  max-width: 750px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.sectionLabel {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--rm-dark-rose);
+  /* font-family: Lato-Heavy, sans-serif; */
+  font-family: var(--rm-font-heading);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sectionTitle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  color: var(--rm-green-dark);
+  font-family: PassionOne-Bold, sans-serif;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.sectionTitle span {
+  margin-top: 5px;
+  color: #986868;
+}
+
+.sectionDescription {
+  max-width: 570px;
+  margin: 19px auto 0;
+  color: var(--rm-muted);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   MAIN GRID
+========================================= */
+
+.policyLayout {
+  display: grid;
+  grid-template-columns: 265px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 35px;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  min-width: 0;
+  align-self: stretch;
+}
+
+.sidebarInner {
+  position: sticky;
+  top: 12;
+  padding: 16px 14px;
+  background: var(--rm-cream);
+  border-radius: var(--rm-radius-md);
+  z-index: 5;
+}
+
+.sidebarHeading {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--rm-dark-rose);
+  font-family: var(--rm-font-heading);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+.sectionNavigation {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.navItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  width: 100%;
+  padding: 5px 6px;
+  border: 0;
+  border-left: 2px solid transparent;
+  border-radius: 0 5px 5px 0;
+  background: transparent;
+  color: var(--rm-text);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background var(--rm-transition),
+    color var(--rm-transition),
+    border-color var(--rm-transition);
+}
+
+.navItem:hover {
+  background: rgba(166, 216, 207, 0.3);
+  color: var(--rm-dark-rose);
+}
+
+.navItemActive {
+  border-left-color: var(--rm-dark-rose);
+  background: rgba(166, 216, 207, 0.3);
+  color: var(--rm-dark-rose);
+}
+
+.navNumber {
+  flex-shrink: 0;
+  color: var(--rm-dark-rose);
+  font-family: var(--rm-font-display);
+  font-size: 14x;
+  font-weight: 700;
+}
+
+.navText {
+  font-family: var(--rm-font-heading);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.sidebarNote {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 10px;
+  background: var(--rm-green);
+  border-radius: var(--rm-radius-sm);
+}
+
+.sidebarNote > svg {
+  width: 19px;
+  height: 19px;
+  color: var(--rm-dark-rose);
+}
+
+.sidebarNote p {
+  margin: 0;
+  color: var(--rm-dark);
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.sidebarNote a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--rm-dark-rose);
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.sidebarNote a svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* =========================================
+   POLICY CARD
+========================================= */
+
+.policyCard {
+  min-width: 0;
+  padding: 0 38px 35px;
+  border: 1px solid rgba(151, 83, 76, 0.14);
+  border-radius: var(--rm-radius-md);
+  background: var(--rm-white);
+  box-shadow: var(--rm-shadow-sm);
+}
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(151, 83, 76, 0.2);
+}
+
+.cardEyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--rm-dark-rose);
+  font-family: var(--rm-font-heading);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+}
+
+.cardHeader h2 {
+  margin: 0;
+  color: var(--rm-dark);
+  font-family: var(--rm-font-heading);
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.cardHeader p {
+  margin: 7px 0 0;
+  color: var(--rm-muted);
+  font-family: var(--rm-font-body);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--rm-cream);
+  color: var(--rm-dark-rose);
+}
+
+.cardIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* =========================================
+   POLICY CONTENT
+========================================= */
+
+.policyContent {
+  padding-top: 10px;
+}
+
+.policyBlock {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 17px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(151, 83, 76, 0.17);
+  scroll-margin-top: 35px;
+}
+
+.blockNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--rm-cream);
+  color: var(--rm-dark-rose);
+  font-family: var(--rm-font-heading);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.blockContent {
+  min-width: 0;
+}
+
+.blockEyebrow {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--rm-dark-rose);
+  font-family: var(--rm-font-heading);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+.blockContent h3 {
+  margin: 0 0 15px;
+  color: var(--rm-dark);
+  font-family: var(--rm-font-heading);
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.blockContent p {
+  margin: 0 0 14px;
+  color: var(--rm-text);
+  /* font-family: var(--rm-font-body); */
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.blockContent p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   POLICY FOOTER
+========================================= */
+
+.policyFooter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: var(--rm-radius-sm);
+  background: var(--rm-green);
+}
+
+.policyFooter > svg {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  color: var(--rm-dark-rose);
+}
+
+.policyFooter h3 {
+  margin: 0 0 5px;
+  color: var(--rm-dark);
+  font-family: var(--rm-font-heading);
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.policyFooter p {
+  margin: 0;
+  color: var(--rm-text);
+  font-family: var(--rm-font-body);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes shieldFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .hero,
+  .heroContainer {
+    min-height: 380px;
+  }
+
+  .heroTitle {
+    font-size: clamp(70px, 10vw, 100px);
+  }
+
+  .heroVisual {
+    width: 38%;
+  }
+
+  .policySection {
+    padding: 75px 0 85px;
+  }
+
+  .policyLayout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .policyCard {
+    padding-inline: 25px;
+  }
+}
+
+/* =========================================
+   TABLET / SMALL LAPTOP
+========================================= */
+
+@media (max-width: 767px) {
+  .hero,
+  .heroContainer {
+    min-height: 360px;
+  }
+
+  .heroContent {
+    width: 100%;
+    padding: 55px 0;
+  }
+
+  .heroTitle {
+    font-size: clamp(65px, 12vw, 90px);
+  }
+
+  .heroTitle > span {
+    white-space: normal;
+  }
+
+  .heroDescription {
+    max-width: 420px;
+    font-size: 14px;
+  }
+
+  .heroVisual {
+    position: absolute;
+    right: -12%;
+    bottom: -20px;
+    width: 45%;
+    min-height: 0;
+    opacity: 0.45;
+  }
+
+  .heroVisualCircle {
+    width: 190px;
+  }
+
+  .heroVisualText {
+    display: none;
+  }
+
+  .policySection {
+    padding: 65px 0 75px;
+  }
+
+  .policyHeading {
+    margin-bottom: 35px;
+  }
+
+  .policyLayout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .sidebarInner {
+    position: relative;
+    top: auto;
+  }
+
+  .sectionNavigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px 12px;
+  }
+
+  .sidebarNote {
+    margin-top: 20px;
+  }
+
+  .policyCard {
+    padding-inline: 22px;
+  }
+
+  .policyBlock {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .hero,
+  .heroContainer {
+    min-height: 330px;
+  }
+
+  .heroContent {
+    /* padding: 45px 0; */
+    padding: 10px 0 0;
+  }
+
+  .heroEyebrow {
+    font-size: 11px;
+    /* margin-bottom: 18px; */
+    margin-bottom: 0px;
+  }
+
+  .heroTitle {
+    font-size: clamp(58px, 14vw, 75px);
+  }
+
+  .heroDescription {
+    max-width: 300px;
+    margin-top: 22px;
+    font-size: 13px;
+  }
+
+  .breadcrumb {
+    margin-top: 22px;
+    font-size: 10px;
+  }
+
+  .heroVisual {
+    right: -18%;
+    bottom: 5px;
+    width: 55%;
+  }
+
+  .heroVisualCircle {
+    width: 150px;
+  }
+
+  .sectionTitle {
+    font-size: clamp(34px, 9vw, 45px);
+  }
+
+  .sectionDescription {
+    font-size: 13px;
+  }
+
+  .sectionNavigation {
+    grid-template-columns: 1fr;
+  }
+
+  .policyCard {
+    padding: 0 16px 22px;
+  }
+
+  .cardHeader {
+    padding: 23px 0;
+  }
+
+  .cardHeader h2 {
+    font-size: 21px;
+  }
+
+  .cardIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .policyBlock {
+    grid-template-columns: 27px minmax(0, 1fr);
+    gap: 10px;
+    padding: 23px 0;
+  }
+
+  .blockNumber {
+    width: 26px;
+    height: 26px;
+    font-size: 10px;
+  }
+
+  .blockContent h3 {
+    font-size: 20px;
+  }
+
+  .blockContent p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .policyFooter {
+    padding: 15px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .heroVisualCircle {
+    animation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* =========================================
+   POLICY LIST ITEMS
+========================================= */
+
+.policyList {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 16px 0 20px;
+  padding-left: 20px;
+  color: var(--rm-text);
+  font-family: var(--rm-font-body);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.policyList li {
+  padding-left: 4px;
+}
+
+.policyList li::marker {
+  color: var(--rm-dark-rose);
+}
+
+@media (max-width: 480px) {
+  .policyList {
+    font-size: 12px;
+    gap: 7px;
+  }
+}
+
+/* =========================================
+   PRIVACY HERO — TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .hero {
+    min-height: 520px;
+  }
+
+  .heroInner {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 15px;
+    padding-inline: 30px;
+    box-sizing: border-box;
+  }
+  .heroTitle {
+    font-size: clamp(2.8rem, 6.5vw, 4rem);
+  }
+
+  .heroVisual {
+    width: 100%;
+    min-height: 320px;
+  }
+
+  .heroFoodFrame {
+    width: 125%;
+    max-width: 610px;
+  }
+}
+
+/* =========================================
+   PRIVACY HERO — MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: auto;
+    padding: 65px 0 35px;
+    background-position: center;
+  }
+
+  .heroInner {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding-inline: 20px;
+    box-sizing: border-box;
+  }
+
+  .heroContent {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .heroEyebrow {
+    font-size: 0.7rem;
+  }
+
+  .heroTitle {
+    font-size: clamp(3.2rem, 11vw, 5rem);
+  }
+
+  .heroDescription {
+    max-width: 420px;
+    font-size: 0.9rem;
+  }
+
+  .heroVisual {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    min-height: 0;
+    width: 100%;
+    margin-top: 20px;
+    opacity: 1;
+  }
+
+  .heroFoodFrame {
+    width: min(100%, 440px);
+  }
+}
+
+/* =========================================
+   PRIVACY HERO — SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 45px 0 30px;
+  }
+
+  .heroTitle {
+    font-size: clamp(2.8rem, 12vw, 3.8rem);
+    line-height: 0.88;
+  }
+
+  .heroDescription {
+    max-width: 330px;
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  .heroButton {
+    min-height: 41px;
+    font-size: 0.68rem;
+  }
+
+  .heroFoodFrame {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .heroFoodFrame {
+    animation: none;
+  }
+}

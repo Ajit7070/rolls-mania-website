@@ -61,7 +61,7 @@
   min-height: 600px;
   overflow: hidden;
 
-  background-image: url("/assets/rolls-mania/openyourrm/openyourrm-hero-bg.png");
+  background-image: url("/assets/rolls-mania/openyourrm/openyourrm-hero-bg.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -123,13 +123,13 @@
 }
 
 .heroCopy h1 span {
-  color: #315d58;
+  color: var(--rm-green-dark);
 }
 
 .heroCopy > p {
   max-width: 500px;
   margin: 22px 0 26px;
-  color: #244440;
+  color: #fff;
   font-family: var(--font-roboto), sans-serif;
   font-size: 16px;
   line-height: 1.8;
@@ -141,12 +141,12 @@
   align-items: center;
   gap: 9px;
   margin-top: 22px;
-  color: #514945;
+  color: #fff;
   font-size: 11px;
 }
 
 .breadcrumb strong {
-  color: #315d58;
+  color: var(--rm-green-dark);
   font-weight: 700;
 }
 
@@ -167,7 +167,7 @@
   z-index: 2;
 
   display: block;
-  width: 112%;
+  width: 100%;
   max-width: none;
   height: auto;
   object-fit: contain;
@@ -403,7 +403,10 @@
   background: transparent;
   color: #77706c;
   cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
 }
 
 .stepItem:disabled {
@@ -565,7 +568,9 @@
   background: #fff;
   color: #292323;
   font-size: 12px;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .field textarea {
@@ -697,7 +702,10 @@
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
     transform 0.2s ease;
 }
 

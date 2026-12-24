@@ -219,7 +219,7 @@ export default function Hero() {
 
           <div className={styles.visual} data-hero-visual>
             <Image
-              src="/assets/rolls-mania/hero/hero-composition2.png"
+              src="/assets/rolls-mania/hero/hero.webp"
               alt="Friends enjoying Rolls Mania"
               width={1133}
               height={1388}

@@ -40,7 +40,7 @@ export default function VideoSection() {
             x: -25,
             duration: 0.45,
           },
-          "-=0.3"
+          "-=0.3",
         )
         .from(
           ".videoTitleLine",
@@ -50,7 +50,7 @@ export default function VideoSection() {
             duration: 0.55,
             stagger: 0.08,
           },
-          "-=0.25"
+          "-=0.25",
         )
         .from(
           ".videoPlayButton",
@@ -60,7 +60,7 @@ export default function VideoSection() {
             duration: 0.7,
             ease: "back.out(1.5)",
           },
-          "-=0.3"
+          "-=0.3",
         );
     }, sectionRef);
 
@@ -100,7 +100,7 @@ export default function VideoSection() {
 
         <div className={styles.background}>
           <Image
-            src="/assets/rolls-mania/video/video-bg.png"
+            src="/assets/rolls-mania/video/video-bg.webp"
             alt=""
             fill
             priority

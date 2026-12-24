@@ -39,7 +39,7 @@
   padding: 55px 0 75px;
 
   /* background-color: #35bdb5; */
-  background-image: url("/assets/rolls-mania/menu_page/menu-hero-bg1.png");
+  background-image: url("/assets/rolls-mania/menu_page/menu-hero-bg.webp");
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -1026,6 +1026,7 @@
   .heroFoodFrame {
     width: 100%;
     max-width: 500px;
+    bottom: -26px;
   }
 
   .heroFoodImage {
@@ -1618,7 +1619,7 @@
   border-radius: 0;
 
   background-color: transparent !important;
-  background-image: url("/assets/rolls-mania/menu_page/crunchy-wrap-bg.png") !important;
+  background-image: url("/assets/rolls-mania/menu_page/crunchy-wrap-bg.webp") !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
   background-size: 100% 100% !important;
@@ -1854,7 +1855,7 @@
   border-radius: 0;
 
   background-color: transparent !important;
-  background-image: url("/assets/rolls-mania/menu_page/crunchy-wrap-bg.png") !important;
+  background-image: url("/assets/rolls-mania/menu_page/crunchy-wrap-bg.webp") !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
   background-size: 100% 100% !important;
@@ -2503,7 +2504,7 @@
 
 .menuPage .finalCta {
   background-color: transparent !important;
-  background-image: url("/assets/rolls-mania/menu_page/final-cta-bg.png") !important;
+  background-image: url("/assets/rolls-mania/menu_page/final-cta-bg2.webp") !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
 

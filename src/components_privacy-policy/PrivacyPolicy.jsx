@@ -46,7 +46,7 @@ const policySections = [
     eyebrow: "04 — HOW WE USE YOUR INFORMATION",
     paragraphs: [
       "By using this site, you agree to the terms of this Privacy Policy. Whenever you submit information via this site, you consent to the collection, use and disclosure of the information in accordance with this Privacy Policy. Except as otherwise stated, we may use information collected via this site to improve the content of our site, to customize the site to your preferences, to communicate information to you (if you have requested it), and for any other purpose specified.",
-      "ROLLS MANIA ® may use the personal information that you submit to restaurant and process that information in order to provide goods and services. Generally, we may use your personal information in the ways in which you would expect, including but not limited to any of the following purposes:",
+      "ROLLS MANIA® may use the personal information that you submit to restaurant and process that information in order to provide goods and services. Generally, we may use your personal information in the ways in which you would expect, including but not limited to any of the following purposes:",
     ],
     list: [
       "To process any job application you may submit.",
@@ -58,7 +58,7 @@ const policySections = [
       "To conduct marketing research.",
     ],
     extraParagraphs: [
-      "Further information on how we use your personal information when using our Internet ordering system. When using the ROLLS MANIA ® internet ordering system additional information is collected when you order online. The internet order system also stores information about your order to help you remember and re-order the same menu in future.",
+      "Further information on how we use your personal information when using our Internet ordering system. When using the ROLLS MANIA ®internet ordering system additional information is collected when you order online. The internet order system also stores information about your order to help you remember and re-order the same menu in future.",
     ],
   },
   {
@@ -90,7 +90,7 @@ const policySections = [
     title: "Click Stream Data",
     eyebrow: "08 — WEBSITE DATA",
     paragraphs: [
-      "Each time you visit the ROLLS MANIA ® site our server collects some anonymous information, known as click-stream data, including the type of browser and system you are using; the address of the site you have come from and move to after your visit; the date and time of your visit; and your server's IP address. ROLLS MANIA ® may collect this information for statistical purposes to find out how the websites is used and navigated, including the number of hits, the frequency and duration of visits, most popular session times. ROLLS MANIA ® may use this information to evaluate and improve the ROLLS MANIA ® websites.",
+      "Each time you visit the ROLLS MANIA ® site our server collects some anonymous information, known as click-stream data, including the type of browser and system you are using; the address of the site you have come from and move to after your visit; the date and time of your visit; and your server's IP address. ROLLS MANIA ® may collect this information for statistical purposes to find out how the websites is used and navigated, including the number of hits, the frequency and duration of visits, most popular session times. ROLLS MANIA® may use this information to evaluate and improve the ROLLS MANIA ® websites.",
     ],
   },
   {
@@ -153,7 +153,7 @@ export default function PrivacyPolicy() {
           <div className={styles.heroVisual}>
             <div className={styles.heroFoodFrame}>
               <Image
-                src="/assets/rolls-mania/privacypolicy/privacybgfood.png"
+                src="/assets/rolls-mania/privacypolicy/privacybgfood.webp"
                 alt="Rolls Mania signature rolls, beverages and food packaging"
                 width={1400}
                 height={1100}
@@ -176,8 +176,8 @@ export default function PrivacyPolicy() {
             </span>
 
             <h2 className={styles.sectionTitle}>
-              KNOW HOW WE
-              <span>PROTECT YOU.</span>
+              WELCOME AT ROLLS MANIA ®,
+              <span>WE RECOGNIZE THAT PRIVACY IS IMPORTANT!</span>
             </h2>
 
             <p className={styles.sectionDescription}>

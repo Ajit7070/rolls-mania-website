@@ -31,7 +31,7 @@ const franchiseDetails = [
     title: "Costs",
     icon: FiTrendingUp,
     points: [
-      "An investment of ₹15–25 lacs required (includes interiors, equipment & some basic expenditure).",
+      "An investment of ₹20–25 lacs required (includes interiors, equipment & some basic expenditure).",
     ],
   },
   {
@@ -152,7 +152,7 @@ export default function OpenYourRM() {
           {/* RIGHT SIDE — NEW FOOD IMAGE */}
           <div className={styles.heroFoodMotion} aria-hidden="true">
             <img
-              src="/assets/rolls-mania/openyourrm/openyourrm-hero-food1.png"
+              src="/assets/rolls-mania/openyourrm/openyourrm-hero-food.webp"
               alt=""
               className={styles.heroFoodImage}
               draggable="false"
@@ -251,7 +251,7 @@ export default function OpenYourRM() {
             {/* RIGHT FOOD IMAGE */}
             <div className={styles.opportunityVisual}>
               <img
-                src="/assets/rolls-mania/openyourrm/rolls1.png"
+                src="/assets/rolls-mania/openyourrm/rolls1.webp"
                 alt="Freshly prepared Rolls Mania rolls"
                 draggable="false"
               />
@@ -403,7 +403,7 @@ export default function OpenYourRM() {
               onMouseLeave={handleFoodMouseLeave}
             >
               <img
-                src="/assets/rolls-mania/openyourrm/details-food.png"
+                src="/assets/rolls-mania/openyourrm/details-food1.webp"
                 alt="Freshly prepared Rolls Mania wraps"
                 className={styles.detailsFoodImage}
                 draggable="false"

@@ -202,7 +202,7 @@ export default function Faq() {
             }}
           >
             <img
-              src="/assets/rolls-mania/faq/faq-hero-food1.png"
+              src="/assets/rolls-mania/faq/faq-hero-food1.webp"
               alt="Delicious Rolls Mania food"
               className={styles.heroFoodImage}
             />
@@ -358,7 +358,7 @@ export default function Faq() {
                 }}
               >
                 <img
-                  src="/assets/rolls-mania/faq/faq-sidebar-food1.png"
+                  src="/assets/rolls-mania/faq/faq-sidebar-food1.webp"
                   alt="Delicious Rolls Mania rolls"
                   className={styles.sidebarFoodImage}
                 />
@@ -392,7 +392,7 @@ export default function Faq() {
 
             <div className={styles.bottomCtaFood}>
               <img
-                src="/assets/rolls-mania/faq/faq-cta-food1.png"
+                src="/assets/rolls-mania/faq/faq-cta-food1.webp"
                 alt="Rolls Mania delicious food collection"
                 className={styles.bottomCtaFoodImage}
               />

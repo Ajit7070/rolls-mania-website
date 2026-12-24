@@ -264,7 +264,7 @@ export default function ContactPage() {
             aria-hidden="true"
           >
             <img
-              src="/assets/rolls-mania/contact/contact-bg-food1.png"
+              src="/assets/rolls-mania/contact/contact-bg-food1.webp"
               alt=""
               className={styles.heroFoodImage}
               draggable="false"
@@ -452,7 +452,7 @@ export default function ContactPage() {
                 </div> */}
 
                 <img
-                  src="/assets/rolls-mania/contact/contact-form-food3.png"
+                  src="/assets/rolls-mania/contact/contact-form-food3.webp"
                   alt="Crispy Rolls Mania snacks served in a yellow branded cup"
                   className={`${styles.foodPromoImage} contactFoodImage`}
                   draggable="false"
@@ -524,7 +524,7 @@ export default function ContactPage() {
          
           <div className={styles.promoFoodWrap}>
             <img
-              src="/assets/rolls-mania/contact/contact-promo-food.png"
+              src="/assets/rolls-mania/contact/contact-promo-food.webp"
               alt="Freshly prepared Rolls Mania wraps"
               className={styles.promoFoodImage}
               loading="lazy"

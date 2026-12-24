@@ -444,8 +444,8 @@ function Field({ field, value, onChange, error }) {
             field.name === "email"
               ? "email"
               : field.name === "contactNumber"
-              ? "tel"
-              : undefined
+                ? "tel"
+                : undefined
           }
         />
       )}
@@ -603,7 +603,7 @@ export default function ApplicationForm() {
 
     // Front-end only: connect your approved submission endpoint before launch.
     setSubmissionMessage(
-      "All sections are complete. The form is validated in your browser, but online submission has not been connected yet."
+      "All sections are complete. The form is validated in your browser, but online submission has not been connected yet.",
     );
   };
 
@@ -645,7 +645,7 @@ export default function ApplicationForm() {
 
           <div className={styles.heroVisual} aria-hidden="true">
             <img
-              src="/assets/rolls-mania/openyourrm/openyourrm-hero-food.png"
+              src="/assets/rolls-mania/openyourrm/application-hero-food.webp"
               alt=""
               draggable="false"
               style={{
