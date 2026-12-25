@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { FaInstagram, FaFacebookF, FaLinkedinIn } from "react-icons/fa";
 
 import styles from "./Footer.module.css";
 
@@ -156,6 +157,37 @@ export default function Footer() {
                   <span></span>
                 </span>
               </a>
+              <div className={styles.socialLinks}>
+                <a
+                  href="https://www.instagram.com/rollsmania/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  className={styles.instagram}
+                >
+                  <FaInstagram />
+                </a>
+
+                <a
+                  href="https://www.facebook.com/rollsmania"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  className={styles.facebook}
+                >
+                  <FaFacebookF />
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/company/20455342/admin/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  className={styles.linkedin}
+                >
+                  <FaLinkedinIn />
+                </a>
+              </div>
             </div>
           </div>
 
