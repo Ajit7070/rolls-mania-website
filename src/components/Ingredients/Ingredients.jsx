@@ -188,6 +188,7 @@ export default function Ingredients() {
           alt=""
           fill
           priority
+          sizes="100vw"
           className={styles.backgroundImage}
         />
       </div>

@@ -75,7 +75,7 @@
   width: 112%;
   max-width: 760px;
   margin-inline: auto;
-  animation: heroFoodFloat 6s ease-in-out infinite;
+  animation: heroFoodFloat 5s ease-in-out infinite;
 }
 
 .heroFoodImage {
@@ -84,6 +84,17 @@
   height: auto;
   object-fit: contain;
   filter: drop-shadow(0 16px 18px rgba(0, 45, 42, 0.12));
+}
+
+@keyframes heroFoodFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
 }
 
 .heroCopy {

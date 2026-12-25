@@ -15,7 +15,7 @@
    ========================================= */
 
 .background {
-  /* position: absolute; */
+  position: absolute;
 
   /* Keep background behind all section content */
   z-index: 0;
@@ -32,8 +32,8 @@
   right: -4vw;
 
   width: auto;
-  /* height: auto; */
-  height: 70px;
+  height: auto;
+  /* height: 70px; */
   overflow: hidden;
 }
 

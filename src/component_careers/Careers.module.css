@@ -126,6 +126,7 @@
   height: auto;
   object-fit: contain;
   user-select: none;
+  animation: careerHeroFloat 6s ease-in-out infinite;
 }
 
 /* APPLICATION SECTION */
@@ -493,6 +494,7 @@
   pointer-events: none;
   filter: drop-shadow(0 12px 15px rgba(80, 43, 26, 0.09));
   will-change: transform, opacity;
+  animation: careerPromoFloat 5.5s ease-in-out infinite;
 }
 
 .foodPromoColumn {
@@ -509,6 +511,37 @@
   margin-top: 70px;
   object-fit: contain;
   pointer-events: none;
+  animation: careerBottomFloat 6.5s ease-in-out infinite;
+}
+
+@keyframes careerHeroFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes careerPromoFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes careerBottomFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
 
 .srOnly {

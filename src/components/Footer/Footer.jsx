@@ -88,10 +88,11 @@ export default function Footer() {
     { label: "Menu", href: "/MenuPage" },
     { label: "Open Your RM", href: "/OpenYourRM" },
     // { label: "Blogs", href: "#Blogs" },
+    { label: "Store Locator", href: "/StoreLocator" },
     { label: "FAQ", href: "/Faq" },
     { label: "Contact", href: "/contact" },
     { label: "Careers", href: "/Careers" },
-    { label: "Testimonials", href: "#Testimonials" },
+    // { label: "Testimonials", href: "#Testimonials" },
   ];
 
   return (
