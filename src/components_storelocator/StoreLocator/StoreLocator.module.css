@@ -76,7 +76,7 @@
 
   transition: transform 0.22s ease-out;
 
-  filter: drop-shadow(0 18px 22px rgba(0, 55, 49, 0.13));
+  filter: drop-shadow(0 -10px 22px rgba(0, 55, 49, 0.13));
 }
 /* Floating animation */
 @keyframes heroFoodFloat {
